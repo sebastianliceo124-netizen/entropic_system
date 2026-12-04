@@ -1,0 +1,5 @@
+header[data-testid="stHeader"],[data-testid="stSidebar"],[data-testid="stToolbar"]{display:none!important}
+.block-container,[data-testid="stMainBlockContainer"]{padding:0 20px 40px!important;max-width:100%!important}
+[data-testid="stElementContainer"]:has(style){display:none}
+/* El botón invisible debe cubrir la tarjeta completa */
+:is([class*="st-key-op_"],[class*="st-key-novela_"],[class*="st-key-video_"]) :is([data-testid="stElementContainer"]:has(button),[data-testid="stElementContainer"]:has(button) div,button){width:100%!important;max-width:none!important;height:100%!important}

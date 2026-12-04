@@ -1,0 +1,776 @@
+{
+ "facciones": [
+  {
+   "id": "orden",
+   "name": "Ministerio del Orden",
+   "agent": "Agentes: Hordos",
+   "color": "#4a90d9",
+   "tags": [
+    "Control político",
+    "Infiltración"
+   ],
+   "tagStyle": "",
+   "desc": "El brazo administrativo y auditor del Imperio. Opera como un ejército de sombras que infiltra gobiernos y elimina la corrupción para mantenerla bajo control.",
+   "role": "Agente político de las sombras del Imperio"
+  },
+  {
+   "id": "paz",
+   "name": "Ministerio de la Paz",
+   "agent": "Agentes: Inquisidores",
+   "color": "#5ecfb0",
+   "tags": [
+    "Superpolicía",
+    "Control de masas"
+   ],
+   "tagStyle": "teal",
+   "desc": "La fuerza de seguridad interna. Especialistas en movilidad, contención y gestión de rebeliones cuando la policía convencional no es suficiente.",
+   "role": "Inquisidor del orden interno galáctico"
+  },
+  {
+   "id": "amor",
+   "name": "Ministerio del Amor",
+   "agent": "Agentes: Domines",
+   "color": "#e07060",
+   "tags": [
+    "Amenazas metafísicas",
+    "Destrucción pura"
+   ],
+   "tagStyle": "coral",
+   "desc": "La fuerza de choque contra cultos y brechas dimensionales. Temidos por su capacidad de detener amenazas de escala planetaria.",
+   "role": "Domine — guardián contra lo imposible"
+  },
+  {
+   "id": "natura",
+   "name": "Ministerio Natura",
+   "agent": "Agentes: Kinds",
+   "color": "#8bc34a",
+   "tags": [
+    "Ecosistemas",
+    "Colonización"
+   ],
+   "tagStyle": "teal",
+   "desc": "Gestor de ecosistemas y vida. Supervisa la terraformación y colonización planetaria. Expertos en guerra de guerrillas y uso del entorno natural.",
+   "role": "Kind — explorador y terraformador imperial"
+  },
+  {
+   "id": "verdad",
+   "name": "Ministerio de la Verdad",
+   "agent": "Agentes: Damnatus",
+   "color": "#9b7fff",
+   "tags": [
+    "Ultra secreto",
+    "Lo desconocido"
+   ],
+   "tagStyle": "purple",
+   "desc": "El organismo más secreto del Imperio. No se ocupa de lo humano ni de lo \"xeno\" común, sino de amenazas que escapan a la comprensión: los devoradores entrópicos.",
+   "role": "Damnatus — agente de lo incomprensible"
+  },
+  {
+   "id": "no_asociado",
+   "name": "No asociado",
+   "agent": "",
+   "color": "#8a8a8a",
+   "tags": [
+    "Independiente"
+   ],
+   "tagStyle": "",
+   "desc": "No perteneces a ningún ministerio imperial. Actúas por tu cuenta, sin insignia ni protección oficial del Imperio.",
+   "role": "Sin afiliación — agente independiente"
+  }
+ ],
+ "razas": [
+  {
+   "id": "human",
+   "icon": "",
+   "name": "Humano Raíz",
+   "subtitle": "La especie matriz",
+   "tags": [
+    "Gen recesivo",
+    "Protección máx."
+   ],
+   "tagStyle": "",
+   "desc": "La humanidad original. Frágiles pero protegidos al borde de la extinción.",
+   "role": "Especie matriz del Ánimus",
+   "traits": "Protección imperial, vidas de ~100 años"
+  },
+  {
+   "id": "elfaris",
+   "icon": "",
+   "name": "Elfaris",
+   "subtitle": "Los Hijos de Vivian",
+   "tags": [
+    "Gen VK2",
+    "Élite genética"
+   ],
+   "tagStyle": "purple",
+   "desc": "Gen mutado VK2 que purga enfermedades y otorga longevidad extrema.",
+   "role": "Élite tecnológica y científica",
+   "traits": "Longevidad extrema, supremacía tecno"
+  },
+  {
+   "id": "nohumano",
+   "icon": "",
+   "name": "No Humano",
+   "subtitle": "Los Artificiales",
+   "tags": [
+    "Alta lealtad",
+    "2ª categoría"
+   ],
+   "tagStyle": "",
+   "desc": "Androides, IAs, Etéreos. Creados para colonizar entornos letales como Júpiter.",
+   "role": "Ciudadanos de segunda categoría",
+   "traits": "Resistencia ambiental, lealtad total",
+   "subraces": [
+    {
+     "id": "robot",
+     "name": "Robot / Androide",
+     "subtitle": "Entidad mecánica",
+     "tags": [
+      "Mecánico"
+     ],
+     "tagStyle": "",
+     "desc": "Cuerpo íntegramente mecánico construido para servir a los fines del imperio."
+    },
+    {
+     "id": "ia",
+     "name": "Inteligencia Artificial",
+     "subtitle": "Sistema de procesamiento",
+     "tags": [
+      "Digital"
+     ],
+     "tagStyle": "",
+     "desc": "Conciencia digital sin cuerpo biológico, alojada en sistemas de procesamiento."
+    },
+    {
+     "id": "etereo",
+     "name": "Etéreo",
+     "subtitle": "Ser singular",
+     "tags": [
+      "Único en su tipo"
+     ],
+     "tagStyle": "purple",
+     "desc": "Raza especial de la que solo se conoce un ejemplo: la Eterna."
+    },
+    {
+     "id": "eugenix",
+     "name": "Eugenix",
+     "subtitle": "Editados in vitro",
+     "tags": [
+      "Extremos"
+     ],
+     "tagStyle": "teal",
+     "desc": "Humanos editados genéticamente y nacidos in vitro para adaptarse a condiciones extremas, como las de Júpiter."
+    },
+    {
+     "id": "demenix",
+     "name": "Demenix",
+     "subtitle": "Editados antes de nacer",
+     "tags": [
+      "Sin enfermedades"
+     ],
+     "tagStyle": "teal",
+     "desc": "Niños editados genéticamente antes de nacer para evitar enfermedades congénitas."
+    }
+   ]
+  },
+  {
+   "id": "anima",
+   "icon": "",
+   "name": "Ánima",
+   "subtitle": "Los Evolutivos Terrestres",
+   "tags": [
+    "Gen dominante",
+    "Alta empatía"
+   ],
+   "tagStyle": "teal",
+   "desc": "ADN humano fusionado con fauna terrestre. Fuertes, ágiles y pasionales.",
+   "role": "Integrados plenamente en la galaxia",
+   "traits": "Gen dominante, fuerza y empatía"
+  },
+  {
+   "id": "impero",
+   "icon": "",
+   "name": "Ímpero",
+   "subtitle": "El Imperio Sumergido",
+   "tags": [
+    "Acuático",
+    "Mitológico"
+   ],
+   "tagStyle": "purple",
+   "desc": "Adaptados al mundo submarino. Pueden heredar rasgos de leviatanes y krakens.",
+   "role": "Conquistadores de mundos líquidos",
+   "traits": "Adaptación acuática, rasgos míticos"
+  },
+  {
+   "id": "humino",
+   "icon": "",
+   "name": "Húmino",
+   "subtitle": "Los Sintonizados",
+   "tags": [
+    "Máx. conexión",
+    "Terraformadores"
+   ],
+   "tagStyle": "teal",
+   "desc": "Nacidos en ecosistemas hipersaturados de Aura. Subtipos: Dries y Fungis.",
+   "role": "Pacíficos con enorme poder político",
+   "traits": "Conexión cósmica máxima, terraformación",
+   "subraces": [
+    {
+     "id": "dries",
+     "name": "Drie",
+     "subtitle": "Persona árbol",
+     "tags": [
+      "Conquista"
+     ],
+     "tagStyle": "teal",
+     "desc": "Destacaron por su gran labor en la conquista planetaria durante la gran cruzada."
+    },
+    {
+     "id": "fungis",
+     "name": "Fungi",
+     "subtitle": "Persona hongo",
+     "tags": [
+      "Terraformación"
+     ],
+     "tagStyle": "teal",
+     "desc": "Poseen la mayor capacidad de adaptación, siendo capaces de terraformar planetas tóxicos mediante su propio cuerpo."
+    }
+   ]
+  }
+ ],
+ "tipos_invocacion": [
+  {
+   "id": "metalica",
+   "icon": "",
+   "name": "Metálica",
+   "subtitle": "Componentes metálicos",
+   "tags": [
+    "Sin secuelas"
+   ],
+   "tagStyle": "",
+   "desc": "Está compuesta puramente de componentes metálicos.",
+   "consequence": "Si es destruida, no pasa nada."
+  },
+  {
+   "id": "traslucida",
+   "icon": "",
+   "name": "Traslúcida",
+   "subtitle": "Transparente, semitransparente o insecto",
+   "tags": [
+    "Riesgo alto"
+   ],
+   "tagStyle": "purple",
+   "desc": "Incluye invocaciones transparentes, semitransparentes o insectos.",
+   "consequence": "Si es eliminada, el invocador pierde su poder para siempre."
+  },
+  {
+   "id": "carne",
+   "icon": "",
+   "name": "De Carne",
+   "subtitle": "Física",
+   "tags": [
+    "Riesgo máximo"
+   ],
+   "tagStyle": "coral",
+   "desc": "Invocaciones que no encajan en las otras categorías. Son las más peligrosas.",
+   "consequence": "Si es destruida, el invocador pierde tanto su poder como su vida."
+  }
+ ],
+ "familias": [
+  {
+   "id": "dathil",
+   "name": "Dathil",
+   "tags": [
+    "Poder bruto"
+   ],
+   "tagStyle": "coral",
+   "desc": "La segunda familia mas grande del Animus, reconocida por sus predominantes ojos purpuras exclusivos de su sangre, descendientes de La Mayor y La Amante, la familia mas cercana en términos sanguíneos a La Eterna y cuya doctrina es bastante simple, ataques frontales, numerosos y salvajes pues su confianza en su poder bruto nace de su propia sangre heredada por los mismos dioses.",
+   "badge": "familia_dathil.png"
+  },
+  {
+   "id": "sharran",
+   "name": "Sharran",
+   "tags": [
+    "Mestizaje"
+   ],
+   "tagStyle": "",
+   "desc": "La familia mas numerosa del Animus, descendientes del Dios de la Guerra y la Diosa de la Sanacion, por su sangre circula, pese al alto mestizaje, el devorador del mundo, una invocación de rasgo hereditaria que corona a la nueva cabeza de la familia siempre que aparece. Su doctrina es la guerra de gerrillas, la ocultación, el sabotaje, la infiltración y la desestabilización mediante ataques a recursos, suministros e infraestructura clave.",
+   "badge": "familia_sharran.png"
+  },
+  {
+   "id": "illumin",
+   "name": "Illumin",
+   "tags": [
+    "Defensa"
+   ],
+   "tagStyle": "teal",
+   "desc": "La mas grande concentración de fungis de la galaxia, mas no una exclusiva, la familia Illumin nace en honor a un dios cuyo papel en la liberación de fungis y dríades marco para siempre su memoria y los ha llevado a asumir la doctrina de la resistencia, el levante de fortalezas impenetrables y la creación de los acorazados mas resistentes y lentos del imperio. No todos los Illumin son fungis, pero todos los fungis son Illumin, aunque sea en el corazon.",
+   "badge": "familia_illumin.png"
+  },
+  {
+   "id": "tynnaz",
+   "name": "Tynnaz",
+   "tags": [
+    "Adaptabilidad"
+   ],
+   "tagStyle": "",
+   "desc": "Se dice que La Resiliente pario a esta familia por obra divina, quizás un parto mas allá del plano mortal que ha dado a luz varios de los mas extrovertidos y colaborativos humanos de la galaxia, Animas, Elfaris, Imperos… todo el que nace Tynnaz, nace listo para colaborar con sus pares en la doctrina de la familia: Las escuadras. Pequeños grupos de soldados expertos en todo o tanto como les es posible.",
+   "badge": "familia_tynnaz.png"
+  },
+  {
+   "id": "kimmon",
+   "name": "Kimmon",
+   "tags": [
+    "Asedio"
+   ],
+   "tagStyle": "coral",
+   "desc": "La Olvidada asumió el rol de la deidad de aquellos provenientes del desierto que, como los fungis, habían sido liberados tiempo atrás, la familia dríade por excelencia posee una doctrina que refuerza toda la idea detrás de ellos y los Illumin, el complementarse mutuamente. La guerra de asedio es su especialidad, no hay familia en la galaxia que les haga frente en esto salvo los Illumin con quienes entrenan siempre en aras de la perfeccion mutua.",
+   "badge": "familia_kimmon.png"
+  },
+  {
+   "id": "duplessis",
+   "name": "Du Plessis",
+   "tags": [
+    "Guerra química"
+   ],
+   "tagStyle": "coral",
+   "desc": "Una guerra devasto a toda la humanidad y entre aquellos que casi someten su libertad se encuentran los Du Plessis quienes, ahora perdonados aceptan mancharse las manos con su doctrina de la guerra química. Entienden que no son los buenos ni los malos, pero alguien debe defender al imperio, alguien debe usar las armas que nadie mas quiere, alguien debe purificar a los que difieran con aquel que gobierna desde el trono de aurita.",
+   "badge": "familia_duplessis.png"
+  },
+  {
+   "id": "nkosi",
+   "name": "Nkosi",
+   "tags": [
+    "Ciencia"
+   ],
+   "tagStyle": "purple",
+   "desc": "Lideraron el casi exterminio de toda la humanidad desde el bando opresor, pero una mente invaluable los rescato del resultado de juicios injustos, han afrontado la redención por medio de los conocimientos genéticos y han llevado al culmen medico a todo el imperio, en las sombras, todo lo que han dado al imperio lo han convertido en la doctrina del terror, aquella que solo nace para defender las libertades mas profundas a cualquier coste.",
+   "badge": "familia_nkosi.png"
+  },
+  {
+   "id": "priestiris",
+   "name": "Priestiris",
+   "tags": [
+    "Aura"
+   ],
+   "tagStyle": "purple",
+   "desc": "Aquellos que ansiaban redención para su dios encontraron el propósito mas digno, ser la familia de los brazos abiertos, aquellos que aceptan a cualquiera sin importar su condición a cambio de dos cosas, lealtad al trono de aurita y a la familia, lo cual incluye su doctrina, la guerra de aura. La familia que cria invocadores, mas o menos fuertes pero en el fondo un ejercito mas enfocado en la calidad que en la cantidad.",
+   "badge": "familia_priestiris.png"
+  },
+  {
+   "id": "diamanka",
+   "name": "Diamanka",
+   "tags": [
+    "Caos"
+   ],
+   "tagStyle": "coral",
+   "desc": "Opresores cuya misión de redencio ha sido la de sembrar el caos, la guerra de trincheras, de multiples frentes y sin objetivo claro a ojos de sus enemigos. confunde y venceras, donde ellos planten el frente mas complejo de un conflicto, no será mas que una simple distracción destinada a gastar recursos innecesarios y abrir brechas en el enemigo.",
+   "badge": "familia_diamanka.png"
+  },
+  {
+   "id": "cissoko",
+   "name": "Cissoko",
+   "tags": [
+    "Orden"
+   ],
+   "tagStyle": "teal",
+   "desc": "Se dudo de su participación en el intento de exterminio de toda la humanidad previa al imperio, aun asi se comprometieron a conseguir su redención e impulsaron su doctrina al servicio del trono de aurita: La disrupción, el análisis, la detección de puntos claves y brechas, ataques precisos y quirúrgicos capaces de causar el caos en las filas enemigas con tan solo un único ataque devastador.",
+   "badge": "familia_cissoko.png"
+  },
+  {
+   "id": "ndior",
+   "name": "Ndior",
+   "tags": [
+    "Logística"
+   ],
+   "tagStyle": "",
+   "desc": "Durante sus juicios negociaron con todas las familias, sabían que saldrían librados aunque sea por poco y querían no solo un puesto especial en el consejo, sino una doctrina simple que todas las familias se pelearían: Administración. La capacidad de gestionar infinitos números para ataques perfectos y adaptables, nulo mal gasto de recursos y donde cada proyectil de plasma esta perfectamente calculado.",
+   "badge": "familia_ndior.png"
+  },
+  {
+   "id": "pretorius",
+   "name": "Pretorius",
+   "tags": [
+    "Espionaje"
+   ],
+   "tagStyle": "purple",
+   "desc": "Abogaron por su absolución en los juicios y a cambio de un periodo de prueba de lealtad se salvaron de un exterminio inminente. Llenos de rencor contra aquellos que trataron de empujar los peores resultados de su juicio han prometido enemistad eterna hacia los Raeshan eligiendo la doctrina del contraespionaje, la falsificación de datos, el hackeo y el sabotaje de los sistemas enemigos.",
+   "badge": "familia_pretorius.png"
+  },
+  {
+   "id": "kondjira",
+   "name": "Kondjira",
+   "tags": [
+    "Masacre"
+   ],
+   "tagStyle": "coral",
+   "desc": "Aquellos que rechazaron la idea de rendirse y fue solo al borde del exterminio que aceptaron sus juicios y eventual unión al imperio, su eterno rencor al Animus los ha llevado a elegir la doctrina de las emboscadas, atraer a todos sus enemigos a trampas, capturándolos o eliminándolos con emboscadas perfectas nacidas de las perfectas lecturas del entorno que poseen.",
+   "badge": "familia_kondjira.png"
+  },
+  {
+   "id": "raeshan",
+   "name": "Raeshan",
+   "tags": [
+    "Fiscalización"
+   ],
+   "tagStyle": "teal",
+   "desc": "Nacieron como un movimiento político que ansiaban mantener vigilado y controlado el poder del imperio pese a, en el fondo, convertirse en parte del poder. Su guerra es el espionaje, ya no solo la infiltración perfecta, sino la capacidad de desaparecer a ojos de sus enemigos, de escalar dentro de las estructuras y jerarquías de sus oponentes para decapitar el poder a gran escala y tomarlo sin resistencia, como si nada hubiese pasado.",
+   "badge": "familia_raeshan.png"
+  },
+  {
+   "id": "laeran",
+   "name": "Laeran",
+   "tags": [
+    "Vehículos"
+   ],
+   "tagStyle": "",
+   "desc": "Nacidos de aquellos agotados de la guerra han elegido el arte y sus sueños por encima de la defensa de la humanidad, lamentablemente esa ultima no es una elección y ante la encrucijada presentada, eligieron los acorazados. No los resistentes, sino los veloces, los precisos y los pequeños, acorazados incluso diseñados para pilotearse por una única persona como servoarmaduras de gran tamaño.",
+   "badge": "familia_laeran.png"
+  },
+  {
+   "id": "novikov",
+   "name": "Novikov",
+   "tags": [
+    "Psicología"
+   ],
+   "tagStyle": "purple",
+   "desc": "No falsifican la información, pero si la manipulan, controlan el relato pues su guerra no se lucha con armas o soldados, se lucha desde un teclado y la prensa, a veces sirviendo al imperio dando las noticias correctas y otras, desestabilizando planetas por medio del miedo y el caos de las falsas noticias y sus consecuencias psicológicas que, por suerte, ellos también están capacitados para atender.",
+   "badge": "familia_novikov.png"
+  },
+  {
+   "id": "dillan",
+   "name": "Dillan",
+   "tags": [
+    "Medicina"
+   ],
+   "tagStyle": "teal",
+   "desc": "Gracias a la diosa de la pureza e inocencia quien asumió su silla en la fundación del imperio, su posición es particular, no luchan, no planean, no odian sino mas bien, aman. Su guerra es contra la muerte misma, su gente busca curar todo lo que puedan y ofrecen la sanidad al imperio entero, amigo o enemigo, todos merecen sobrevivir, todos merecen una segunda oportunidad, cueste lo que cueste.",
+   "badge": "familia_dillan.png"
+  },
+  {
+   "id": "zaekan",
+   "name": "Zaekan",
+   "tags": [
+    "Honor"
+   ],
+   "tagStyle": "",
+   "desc": "Buscando mejorar la imagen del que se volvería el dios del arte, eligieron una filosofía completa que los definiría: Todo Es Arte. Es a raíz de esta filosofía que su doctrina, la guerra marcial se ha visto empapada por la idea del honor, del respeto y el espectáculo, brillan como pocos en el campo de batalla, no les aterra que sus enemigos sepan sus movimientos y tratan la batalla con la misma euforia que con la musica o la pintura.",
+   "badge": "familia_zaekan.png"
+  },
+  {
+   "id": "gahel",
+   "name": "Gahel",
+   "tags": [
+    "Reconstrucción"
+   ],
+   "tagStyle": "teal",
+   "desc": "Alguien debia estudiar a los dioses, a sus doctrinas, ritos y cultos. Esta familia nace para las tareas teologicas del imperio, ansían comprender la divinidad y usarla al servicio de la humanidad, del trono de aurita y de La Eterna. Su guerra es complementaria a su fe y misión, no buscan ganar, sino comprender y limpiar impurezas, no les preocupa el prestigio, sino una misión bien hecha, ya sea la palabra de un dios o la limpieza de un planeta.",
+   "badge": "familia_gahel.png"
+  },
+  {
+   "id": "diallo",
+   "name": "Diallo",
+   "tags": [
+    "Tecnología"
+   ],
+   "tagStyle": "purple",
+   "desc": "Primero opresores, luego liberadores, luego traidores y en la actualidad, el pilar tecnológico de toda la humanidad, una familia rechazada y despreciada por todas las demás pero, tan necesaria que en el fondo es intocable, son el culmen tecnológico del imperio a la par de cualquier otra familia científica, son el motor económico y mas importante, son aquellos que, desde la lejania, devastan fuerzas enemigas con la guerra a distancia.",
+   "badge": "familia_diallo.png"
+  }
+ ],
+ "auras": [
+  {
+   "id": "destructor",
+   "name": "Destructor",
+   "subtitle": "La fuerza bruta",
+   "tags": [
+    "Fuerza directa",
+    "Resistencia"
+   ],
+   "tagStyle": "coral",
+   "desc": "Aumenta su poder, destruye el entorno, o comparte ese estado con aliados.",
+   "adapt": "Densidad de piel y órganos superior: la esponja de daño física ideal.",
+   "risk": "Depresión Mayor · PTSD",
+   "badge": "aura_destructor.png"
+  },
+  {
+   "id": "ladron",
+   "name": "Ladrón",
+   "subtitle": "El genio táctico",
+   "tags": [
+    "Táctica",
+    "Hiperfoco"
+   ],
+   "tagStyle": "",
+   "desc": "Roba objetos, capacidades físicas o habilidades mágicas ajenas.",
+   "adapt": "Cerebro con hiperfoco: neuronas a velocidad superior.",
+   "risk": "Ansiedad Severa",
+   "badge": "aura_ladron.png"
+  },
+  {
+   "id": "convocador",
+   "name": "Convocador",
+   "subtitle": "El vinculador",
+   "tags": [
+    "Empatía",
+    "Ente propio"
+   ],
+   "tagStyle": "teal",
+   "desc": "Crea un ente autónomo de aura con voluntad y poderes únicos.",
+   "adapt": "Mente altamente adaptable e improvisadora.",
+   "risk": "Apego Ansioso · Dependencia Emocional",
+   "badge": "aura_convocador.png"
+  },
+  {
+   "id": "transportador",
+   "name": "Transportador",
+   "subtitle": "El maestro espacial",
+   "tags": [
+    "Movilidad",
+    "Teatro"
+   ],
+   "tagStyle": "purple",
+   "desc": "Maestro absoluto del espacio: teletransporte planetario e interestelar.",
+   "adapt": "Cerebro que procesa orientación mejor que cualquier supercomputador.",
+   "risk": "Narcisismo · Trastorno Histriónico",
+   "badge": "aura_transportador.png"
+  },
+  {
+   "id": "alterador",
+   "name": "Alterador",
+   "subtitle": "El dios creador",
+   "tags": [
+    "Transmutación",
+    "Instinto"
+   ],
+   "tagStyle": "coral",
+   "desc": "Reescribe las leyes del universo: transforma materia, biología y física.",
+   "adapt": "El tipo más compatible con el Aura. Nace con poderes activos por instinto.",
+   "risk": "Psicopatía · TLP · Narcisismo",
+   "badge": "aura_alterador.png"
+  },
+  {
+   "id": "controlador",
+   "name": "Controlador",
+   "subtitle": "El hacker mental",
+   "tags": [
+    "Control mental",
+    "Convergencia"
+   ],
+   "tagStyle": "purple",
+   "desc": "Hackea voluntades, subyuga constructos, puede reescribir personalidades.",
+   "adapt": "Blindaje Cognitivo: procesa miles de mentes a la vez. La Convergencia.",
+   "risk": "Esquizoide · Alexitimia",
+   "badge": "aura_controlador.png"
+  }
+ ],
+ "nombres": [
+  [
+   "Zahir",
+   "Amir",
+   "Farid",
+   "Idris",
+   "Nasir",
+   "Rashid",
+   "Tariq",
+   "Jalil",
+   "Malik",
+   "Samir",
+   "Qadir",
+   "Zaid",
+   "Karim",
+   "Yusuf",
+   "Hamza",
+   "Adnan",
+   "Rami",
+   "Walid",
+   "Fahad",
+   "Omar",
+   "Amina",
+   "Layla",
+   "Nadia",
+   "Samira",
+   "Yasmin",
+   "Zara",
+   "Farah",
+   "Leila",
+   "Noor",
+   "Rania",
+   "Salma",
+   "Dalia",
+   "Hana",
+   "Jamila",
+   "Soraya"
+  ],
+  [
+   "Aurelius",
+   "Marinus",
+   "Cassian",
+   "Valerius",
+   "Octavian",
+   "Severin",
+   "Marcellus",
+   "Corvinus",
+   "Flavius",
+   "Tiberian",
+   "Sabinus",
+   "Renatus",
+   "Fabricus",
+   "Vivander",
+   "Virelian",
+   "Castellan",
+   "Domitor",
+   "Valdric",
+   "Silvano",
+   "Marcelo",
+   "Augusto",
+   "Emiliano",
+   "Horacio",
+   "Lucian",
+   "Aemilia",
+   "Livia",
+   "Octavia",
+   "Flavia",
+   "Cornelia",
+   "Marcella",
+   "Valeria",
+   "Serena",
+   "Vivanne",
+   "Caelia",
+   "Renata"
+  ],
+  [
+   "Kiba",
+   "Rune",
+   "Sable",
+   "Ashen",
+   "Vex",
+   "Pyra",
+   "Briar",
+   "Fenwick",
+   "Kestrel",
+   "Vesper",
+   "Thistle",
+   "Juniper",
+   "Onyx",
+   "Rowan",
+   "Storm",
+   "Lynx",
+   "Fennec",
+   "Cinder",
+   "Wren",
+   "Talon",
+   "Moss",
+   "Ember",
+   "Slate",
+   "Birch",
+   "Nimbus",
+   "Frost",
+   "Quill",
+   "Bramble",
+   "Shade",
+   "Dune",
+   "Willow",
+   "Fable",
+   "Marrow",
+   "Sparrow",
+   "Vixen"
+  ],
+  [
+   "Kwame",
+   "Kofi",
+   "Sefu",
+   "Jelani",
+   "Baraka",
+   "Tendai",
+   "Chike",
+   "Kamau",
+   "Thabo",
+   "Kito",
+   "Amara",
+   "Zola",
+   "Imani",
+   "Aziza",
+   "Makena",
+   "Zuri",
+   "Ayanna",
+   "Naledi",
+   "Folami",
+   "Nia",
+   "Bakari",
+   "Dembe",
+   "Enzi",
+   "Faraji",
+   "Juma",
+   "Okoye",
+   "Ama",
+   "Adia",
+   "Panya",
+   "Sanaa"
+  ],
+  [
+   "Kanku",
+   "Mbuyi",
+   "Tshimanga",
+   "Kalala",
+   "Mfumu",
+   "Nsimba",
+   "Lukusa",
+   "Kabongo",
+   "Mputu",
+   "Ilunga",
+   "Mwamba",
+   "Kasongo",
+   "Ngalula",
+   "Tshala",
+   "Kalonji",
+   "Mbala",
+   "Nzuzi",
+   "Tshibangu",
+   "Mavinga",
+   "Kabeya",
+   "Mujinga",
+   "Kimpa",
+   "Lomboto",
+   "Nkemba",
+   "Tumba",
+   "Mbombo",
+   "Kazadi",
+   "Nkosi",
+   "Ditu",
+   "Mabiala"
+  ],
+  [
+   "Adebayo",
+   "Chinedu",
+   "Emeka",
+   "Tunde",
+   "Oluwaseun",
+   "Nnamdi",
+   "Uche",
+   "Kehinde",
+   "Taiwo",
+   "Musa",
+   "Ibrahim",
+   "Chidi",
+   "Obinna",
+   "Segun",
+   "Femi",
+   "Ngozi",
+   "Folake",
+   "Chiamaka",
+   "Ifeoma",
+   "Adaeze",
+   "Chidinma",
+   "Aisha",
+   "Fatima",
+   "Yemi",
+   "Bisi",
+   "Amara",
+   "Zainab",
+   "Damilola",
+   "Kunle",
+   "Ada"
+  ]
+ ]
+}

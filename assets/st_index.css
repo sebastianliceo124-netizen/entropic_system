@@ -1,0 +1,31 @@
+.stApp{background:var(--bg);color:var(--text);font-family:var(--font-body)}
+.st-key-nav{position:sticky;top:0;z-index:100;background:rgba(10,12,10,.96);border-bottom:1px solid var(--border);margin:0 -20px;padding:8px 2rem;width:calc(100% + 40px)!important;min-height:64px}
+.st-key-nav img.es-navlogo{height:34px}
+.st-key-nav a,.st-key-nav button{background:none!important;border:none!important;text-decoration:none}
+.st-key-nav :is(a,button) p,.es-links a{font-family:var(--font-ui);font-size:11px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)!important;font-weight:500}
+.es-links{display:flex;gap:2rem;align-items:center;height:34px}
+.es-links a{text-decoration:none}
+.st-key-nav input{font-family:var(--font-ui);font-size:12px}
+.hero{padding-top:5rem}
+.hero p{margin:0 auto;font-family:var(--font-body)}
+.hero-eyebrow{justify-content:center}
+.st-key-cuerpo{max-width:1200px;margin:0 auto}
+.section-header{margin:0}
+[data-testid="stColumn"]:has(.ad-panel){position:sticky;top:84px;align-self:flex-start}
+.ad-panel{position:static}
+[class*="st-key-novela_"]{width:140px!important;position:relative;gap:0}
+[class*="st-key-video_"]{position:relative;gap:0}
+[class*="st-key-novela_"] [data-testid="stElementContainer"]:has(button),[class*="st-key-video_"] [data-testid="stElementContainer"]:has(button){position:absolute;inset:0;z-index:5}
+:is([class*="st-key-novela_"],[class*="st-key-video_"]) :is(.stButton,.stButton>div,button){width:100%!important;height:100%!important}
+:is([class*="st-key-novela_"],[class*="st-key-video_"]) button{opacity:0}
+[class*="st-key-novela_"]:hover .novel-card,[class*="st-key-video_"]:hover .video-card{transform:translateY(-4px)}
+[class*="st-key-video_"]:hover .play-overlay{opacity:1}
+[data-testid="stDialog"] [role="dialog"]{background:var(--surface);border:1px solid var(--border)}
+[data-testid="stDialog"] [role="dialog"]:has(.es-panel){position:fixed;top:0;right:0;height:100vh;max-height:100vh;width:min(440px,100%);margin:0;border-radius:0;overflow-y:auto}
+.es-panel .panel-header{padding:0 0 1rem}
+.es-cap{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid rgba(61,139,110,.07);text-decoration:none}
+.stApp button[kind="primary"]{background:var(--jade);border-color:var(--jade);color:#0a0c0a}
+footer.es-pie{margin:0 -20px}
+@media(max-width:768px){.es-links{display:none}.ad-panel{display:none}.st-key-nav{padding:8px 1rem}}
+.stApp .hero-eyebrow{margin:0 0 1.5rem}
+.stApp .hero-logo{margin:0 auto 1.5rem}
