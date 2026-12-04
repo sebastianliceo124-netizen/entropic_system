@@ -116,5 +116,5 @@ with lateral:
          f'<a class="ad-btn" href="{config.YT_URL}" target="_blank">Contactar</a></div></div>')
 
 html(f'<footer class="es-pie">© 2026 Entropic System — <a href="{config.YT_URL}" target="_blank">YouTube</a> · '
-     f'<a href="{config.WATTPAD_URL}" target="_blank">Wattpad</a> · <a href="{config.KOFI}" target="_blank">Patreon</a> · '
+     f'<a href="{config.WATTPAD_URL}" target="_blank">Wattpad</a> · <a href="{config.KOFI}" target="_blank">KOFI</a> · '
      f'<a href="{config.INSTAGRAM}" target="_blank">Instagram</a></footer>')
