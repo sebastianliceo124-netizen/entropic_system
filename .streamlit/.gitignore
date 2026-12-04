@@ -1,0 +1,3 @@
+.streamlit/secrets.toml
+data/capitulos.json
+__pycache__/
