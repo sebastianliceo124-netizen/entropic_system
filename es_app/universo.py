@@ -92,6 +92,18 @@ def etiqueta_raza(pj):
     return f"{raza['name']} — {sub['name']}" if sub else raza["name"]
 
 
+def advertencia(familia_id, dios_id):
+    """Aviso si la familia choca con el dios elegido; None si no hay conflicto."""
+    f, d = buscar(FAMILIAS, familia_id), buscar(DIOSES, dios_id)
+    if not f or not d:
+        return None
+    if d["id"] in f.get("rechaza", []):
+        return f"La familia {f['name']} rechaza o discrimina a los creyentes de {d['name']}."
+    if d["id"] in f.get("recelo", []):
+        return f"La familia {f['name']} no ve con buenos ojos, o ve como algo raro, creer en {d['name']}."
+    return None
+
+
 def faltantes(pj):
     raza = buscar(RAZAS, pj["race"])
     f = []
