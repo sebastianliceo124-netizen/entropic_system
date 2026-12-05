@@ -935,7 +935,7 @@
  ],
  "dioses": [
   {
-   "name": "La Mayor (Pury)",
+   "name": "La Mayor ",
    "subtitle": "Creación y destrucción",
    "desc": "Ánima canina de ojos amatista que descubrió cómo ascender, puso fin a la Guerra de los Tres Cielos y lideró a los exterminadores en la Era de la Monstruosidad. Es la madre de todos los dioses y creadora del Ánimus, dejando a su hija, La Eterna, como emperatriz.",
    "id": "mayor",
@@ -952,7 +952,7 @@
    ]
   },
   {
-   "name": "El Gentil (Shar)",
+   "name": "El Gentil ",
    "subtitle": "Garra, valor y honor",
    "desc": "Hermano ciego de La Mayor y antiguo gobernante de la macrociudad de Terra Coronia. Dio origen a la familia Sharran (herederos naturales de Terra y expertos en el aura de Sensor).",
    "id": "gentil",
@@ -971,7 +971,7 @@
    ]
   },
   {
-   "name": "La Amante (Dahl)",
+   "name": "La Amante ",
    "subtitle": "Amor, confianza y lealtad",
    "desc": "Pareja de La Mayor y una de las tres madres de La Eterna. Fundó la familia Datil (caracterizada por altos índices de elfaris/ánimas y ojos púrpuras), la última en unirse al Ánimus cuando ella falleció de forma natural. Sus ritos matrimoniales se celebran frente al océano.",
    "id": "amante",
@@ -994,7 +994,7 @@
    ]
   },
   {
-   "name": "La Resiliente (Tyna)",
+   "name": "La Resiliente ",
    "subtitle": "Estabilidad, silencio y calma",
    "desc": "Sobrevivió a la Guerra de los Tres Cielos y ascendió tras meditar sobre la destrucción y la muerte de El Charlatán, inaugurando a la familia Tinas. Es considerada la deidad más ausente porque busca que sus fieles (principalmente monjes) hallen su propia paz interior.",
    "id": "resiliente",
@@ -1011,7 +1011,7 @@
    ]
   },
   {
-   "name": "La Curadora (Dyna)",
+   "name": "La Curadora ",
    "subtitle": "Sanidad, cuidado al prójimo y misericordia",
    "desc": "Pareja de Shar; cuidó a los Sharran tras su muerte y restauró la vida y las junglas en Terra después de la guerra. Médicos y seguidores abren portales mediante la fe para invocar sus aguas sanadoras.",
    "id": "curadora",
@@ -1030,7 +1030,7 @@
    ]
   },
   {
-   "name": "El Primero (Illu)",
+   "name": "El Primero ",
    "subtitle": "Altruismo, iluminación y autoconfianza",
    "desc": "Fue el primer humano en ascender siguiendo los pasos de La Eterna. Actúa como moderador y juez tras la muerte, custodiando las puertas del plano divino y decidiendo el destino de las almas; sus fieles integran la divina fiscalía.",
    "id": "primero",
@@ -1053,7 +1053,7 @@
    ]
   },
   {
-   "name": "El Charlatán (Leol)",
+   "name": "El Charlatán ",
    "subtitle": "Palabra, oratoria, estrategia política y transparencia",
    "desc": "Murió antes de la guerra y su fallecimiento marcó profundamente a La Resiliente. En los juicios tras la muerte actúa como abogado defensor y ofrece una segunda oportunidad a quienes reconocen sus errores.",
    "id": "charlatán",
@@ -1075,7 +1075,7 @@
    ]
   },
   {
-   "name": "La Solitaria (Kym)",
+   "name": "La Solitaria",
    "subtitle": "Soledad, simpleza y retiro tranquilo",
    "desc": "Deidad venerada por quienes han cumplido sus metas vitales y buscan un descanso sereno tras una vida plena (destino que, según se cree, anhela La Eterna al final de sus días).",
    "id": "solitaria",
@@ -1094,7 +1094,7 @@
    ]
   },
   {
-   "name": "El Sacrificado (Gohng)",
+   "name": "El Sacrificado",
    "subtitle": "Martirio, penitentes y quienes han perdido la fe o fueron usados como piezas prescindibles",
    "desc": "Fue empleado como sacrificio por La Mayor durante la Guerra de los Tres Cielos para asegurar la victoria. Ampara a quienes sufren en vano o niegan a las demás deidades.",
    "id": "sacrificado",
@@ -1112,7 +1112,7 @@
    ]
   },
   {
-   "name": "El Poderoso (Hyp)",
+   "name": "El Poderoso ",
    "subtitle": "Balance y equilibrio absoluto entre vicios y virtudes",
    "desc": "Amante de La Regente y deidad predilecta de los inquisidores. Participa como testigo imparcial en los juicios de Ilu a favor de la fiscalía o de El Charlatán.",
    "id": "poderoso",
@@ -1130,7 +1130,7 @@
    ]
   },
   {
-   "name": "El Mentiroso (Priest)",
+   "name": "El Mentiroso ",
    "subtitle": "Esperanza, supervivencia y fuerza de voluntad",
    "desc": "Acusado de haber manipulado al panteón para que ascendiera, aunque su culto sostiene que jamás mintió y que su Libro de las Profecías anuncia el regreso de los dioses y una nueva era dorada.",
    "id": "mentiroso",
@@ -1156,7 +1156,7 @@
    ]
   },
   {
-   "name": "El Hermoso (Zaika)",
+   "name": "El Hermoso ",
    "subtitle": "Arte, alma y sensibilidad",
    "desc": "El más popular de los cinco dioses del Dragón; sus mitos lo retratan como una figura mesiánica que se enfrentó a La Mayor sobre cómo reconstruir el mundo, cediéndole (o siéndole arrebatado) su poder.",
    "id": "hermoso",
@@ -1177,7 +1177,7 @@
    ]
   },
   {
-   "name": "El Navegante (Gael)",
+   "name": "El Navegante ",
    "subtitle": "Sueños y conciencia compartida",
    "desc": "El menos polémico de los dioses del Dragón; vinculado a los navegantes (subtipo de controladores) y a la Convergencia, advirtiendo contra su uso en no controladores.",
    "id": "navegante",
@@ -1198,7 +1198,7 @@
    ]
   },
   {
-   "name": "El Olvidado (Rem)",
+   "name": "El Olvidado ",
    "subtitle": "Viaje y desplazamiento espacial",
    "desc": "Su nombre original se perdió (recordado como Rem en las plegarias); los invocadores transportadores se encomiendan a él antes de realizar viajes interestelares.",
    "id": "olvidado",
@@ -1221,7 +1221,7 @@
    ]
   },
   {
-   "name": "El Temerario (Gido)",
+   "name": "El Temerario ",
    "subtitle": "Destino y quienes lo desafían  y último en ser reconocido oficialmente",
    "desc": "Nació para equilibrar la comprensión humana de la entropía, pero envía fragmentos del gran esquema a sus creyentes que suelen destruir su consuelo espiritual al final de sus vidas.",
    "id": "temerario",
@@ -1239,7 +1239,7 @@
    ]
   },
   {
-   "name": "El Mortal (Rensha)",
+   "name": "El Mortal",
    "subtitle": "Perseverancia, esfuerzo y superación personal",
    "desc": "Primer \"nulo\" (ser sin alma) y benefactor de la familia Rhan. Contradictoriamente, los nulos tienen vedada la entrada al más allá por carecer de alma.",
    "id": "mortal",
@@ -1259,7 +1259,7 @@
    ]
   },
   {
-   "name": "La Regente (Laina)",
+   "name": "La Regente ",
    "subtitle": "Gobierno, liderazgo y administración",
    "desc": "Fundó el imperio previo al Ánimus y juzga a todo aquel con cargos administrativos sin importar si cree en ella o no.",
    "id": "regente",
@@ -1279,7 +1279,7 @@
    ]
   },
   {
-   "name": "El Convergente (Kimo)",
+   "name": "El Convergente ",
    "subtitle": "Estrategia y reflexión",
    "desc": "Consejero de La Regente y de La Eterna, padre de los Novikov y estratega clave junto a La Devastadora durante la Guerra de los Tres Cielos. Los guerreros se encomiendan a él para vencer de forma óptima.",
    "id": "convergente",
@@ -1299,7 +1299,7 @@
    ]
   },
   {
-   "name": "La Pura (Dill)",
+   "name": "La Pura ",
    "subtitle": "Pureza, niños y familia",
    "desc": "Única diosa que participó activamente en el consejo inicial del Ánimus junto a La Eterna, representando su opuesto cálido, pasional y transparente frente al carácter frío y calculador de la emperatriz.",
    "id": "pura",
@@ -1317,7 +1317,7 @@
    ]
   },
   {
-   "name": "La Devastadora (Dana)",
+   "name": "La Devastadora",
    "subtitle": "Caos, diversión y ciencia",
    "desc": "Patrona de la familia Diálo; incomprendida por el imperio como mera fuerza caótica, es en realidad quien impulsa todo avance científico, matemático y armamentístico, siendo la única diosa que nunca abandonó el plano material y ayuda de manera sutil.",
    "id": "devastadora",
