@@ -14,12 +14,13 @@ RAZAS = _U["razas"]
 TIPOS = _U["tipos_invocacion"]
 FAMILIAS = _U["familias"]
 AURAS = _U["auras"]
+DIOSES = _U["dioses"]
 NOMBRES = _U["nombres"]
 
 TEXTOS = {"name": 40, "trasfondo": 5000, "apariencia": 3000, "habilidad": 3000, "invocacion": 1500}
 FOTOS = ("photo", "invocacionFoto")
 ELECCIONES = {"faccion": FACCIONES, "race": RAZAS, "tipoInvocacion": TIPOS,
-              "familia": FAMILIAS, "aura1": AURAS, "aura2": AURAS}
+              "familia": FAMILIAS, "dios": DIOSES, "aura1": AURAS, "aura2": AURAS}
 
 
 def buscar(lista, ident):
@@ -111,12 +112,14 @@ def filas_ficha(pj):
     tipo = buscar(TIPOS, pj["tipoInvocacion"])
     a1, a2 = buscar(AURAS, pj["aura1"]), buscar(AURAS, pj["aura2"])
     aura = lambda a: f"{a['name']} — {a['subtitle']}" if a else ""
+    dios = buscar(DIOSES, pj["dios"])
     faccion = (f"{fac['name']} — {fac['agent']}" if fac["agent"] else fac["name"]) if fac else ""
     return [
         ("Nombre", pj["name"] or "Sin nombre"),
         ("Especie", etiqueta_raza(pj) or "—"),
         ("Familia", fam["name"] if fam else "Sin familia asignada"),
         ("Facción", faccion or "Sin ministerio asignado"),
+        ("Dios", f"{dios['name']} — {dios['subtitle']}" if dios else "Sin dios elegido"),
         ("Invocación", pj["invocacion"].strip() or "Sin especificar"),
         ("Tipo", f"{tipo['name']}. {tipo['consequence']}" if tipo else "Sin especificar"),
         ("Apariencia", pj["apariencia"].strip() or "Sin especificar"),
