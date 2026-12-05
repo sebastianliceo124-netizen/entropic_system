@@ -25,7 +25,7 @@ def cargar(nuevo_pj, editando=None):
 
 def ir(pantalla):
     ss.pantalla = pantalla
-    clave = {"faccion": "faccion", "race": "race", "tipoInvocacion": "tipoInvocacion", "familia": "familia"}.get(pantalla)
+    clave = {"faccion": "faccion", "race": "race", "tipoInvocacion": "tipoInvocacion", "familia": "familia", "dios": "dios"}.get(pantalla)
     if clave:
         ss.temp = pj[clave]
     elif pantalla == "subrace":
@@ -73,6 +73,7 @@ BANNERS = {
     "tipoInvocacion": ("tipoInvocacion", "Tipo de Invocación", "¿De qué naturaleza es tu invocación?"),
     "aura": ("aura", "Tipo de Invocador", "¿Qué tipo de invocador eres? (hasta 2)"),
     "familia": ("familia", "Familia / Casa", "¿A qué familia o casa perteneces? (opcional)"),
+    "dios": ("dios", "Dios del Ánimus", "¿A cuál de los 20 dioses te encomiendas? (opcional)"),
 }
 
 
@@ -89,7 +90,8 @@ def elegido(clave):
         return None
     if clave == "race":
         return u.etiqueta_raza(pj), x["subtitle"], None
-    sub = {"faccion": x.get("agent"), "tipoInvocacion": x["desc"], "familia": x["desc"]}[clave]
+    sub = {"faccion": x.get("agent"), "tipoInvocacion": x["desc"], "familia": x["desc"],
+           "dios": x.get("subtitle")}[clave]
     return x["name"], sub, f"familia_{x['id']}.png" if clave == "familia" else None
 
 
@@ -136,6 +138,7 @@ def principal():
                     with col:
                         banner(clave)
             banner("familia")
+            banner("dios")
             texto("trasfondo", "Trasfondo", height=180,
                   placeholder="Cuenta la historia de tu personaje: origen, pasado, motivaciones, relaciones...")
             texto("apariencia", "Apariencia", height=130,
@@ -208,6 +211,8 @@ def tarjeta(x, clave, activo, bloqueada, badge, multiple, opcional, marca):
     sub = f'<div class="small-meta">{e(x["subtitle"])}</div>' if x.get("subtitle") else ""
     aviso = x.get("consequence") or x.get("risk")
     aviso = f'<div class="disorder-row">⚠ {e(aviso)}</div>' if aviso else ""
+    if x.get("plano"):
+        aviso += f'<div class="option-card-desc" style="margin-top:7px"><b>Plano y bestias:</b> {e(x["plano"])}</div>'
     chip = f'<div class="chosen-badge" style="margin-top:7px">{marca}</div>' if marca else ""
     fondo = ""
     if x.get("color"):
@@ -233,6 +238,8 @@ def pantalla_lista(clave):
                            u.TIPOS, None, True, "Confirmar tipo"),
         "familia": ("Linaje", "Elige tu Familia.", "Las grandes casas del Imperio, cada una con su propia doctrina y especialidad.",
                     u.FAMILIAS, "familia", True, "Confirmar familia"),
+        "dios": ("Panteón del Ánimus", "Elige tu Dios.", "Las veinte deidades surgidas tras la Guerra de los Tres Cielos.",
+                 u.DIOSES, None, True, "Confirmar dios"),
         "aura": ("Naturaleza del Aura", "Reclama tu Poder.", "", u.AURAS, "aura", False, "Confirmar invocadores"),
         "subrace": (f"{raza['name']} — Variantes" if raza else "", f"Elige tu tipo de {raza['name']}." if raza else "",
                     "", raza.get("subraces", []) if raza else [], None, False, "Confirmar variante"),
@@ -246,9 +253,11 @@ def pantalla_lista(clave):
         if multiple:
             html('<div class="aura-note"><strong>Amalgamas:</strong> puedes elegir hasta dos tipos. '
                  'Un tercero desgarraría tu mente.</div>')
-        if clave == "familia":
-            filtro = st.text_input("Filtrar por nombre o especialidad", key="filtro").strip().lower()
-            lista = [f for f in lista if filtro in (f["name"] + " " + " ".join(f["tags"])).lower()]
+        if clave in ("familia", "dios"):
+            etiqueta = "Filtrar por nombre o " + ("dominio" if clave == "dios" else "especialidad")
+            filtro = st.text_input(etiqueta, key=f"filtro_{clave}").strip().lower()
+            lista = [f for f in lista
+                     if filtro in " ".join([f["name"], f.get("subtitle", ""), *f["tags"]]).lower()]
         for x in lista:
             activo = x["id"] in ss.temp if multiple else ss.temp == x["id"]
             marca = ""
@@ -343,6 +352,7 @@ def ficha():
         fila("Especie", valor(filas["Especie"])),
         fila("Familia", valor(filas["Familia"], "familia_" + pj["familia"] + ".png" if pj["familia"] else None)),
         fila("Facción", valor(filas["Facción"])),
+        fila("Dios", valor(filas["Dios"])),
         fila("Invocación", inv),
         fila("Tipo", valor(filas["Tipo"])),
         fila("Apariencia", valor(filas["Apariencia"]), "very-tall"),
@@ -384,7 +394,7 @@ elif pantalla == "mis":
         st.button("← Volver", key="volver", on_click=ir, args=("home",))
         html('<div class="hero-eyebrow">Archivo del Ánimus</div><div class="hero-title">Mis personajes</div>')
         mis_personajes()
-elif pantalla in ("faccion", "race", "subrace", "tipoInvocacion", "familia", "aura"):
+elif pantalla in ("faccion", "race", "subrace", "tipoInvocacion", "familia", "dios", "aura"):
     pantalla_lista(pantalla)
 else:
     principal()
