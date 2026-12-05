@@ -139,6 +139,9 @@ def principal():
                         banner(clave)
             banner("familia")
             banner("dios")
+            choque = u.advertencia(pj["familia"], pj["dios"])
+            if choque:
+                st.warning(choque, icon="⚠️")
             texto("trasfondo", "Trasfondo", height=180,
                   placeholder="Cuenta la historia de tu personaje: origen, pasado, motivaciones, relaciones...")
             texto("apariencia", "Apariencia", height=130,
@@ -211,8 +214,16 @@ def tarjeta(x, clave, activo, bloqueada, badge, multiple, opcional, marca):
     sub = f'<div class="small-meta">{e(x["subtitle"])}</div>' if x.get("subtitle") else ""
     aviso = x.get("consequence") or x.get("risk")
     aviso = f'<div class="disorder-row">⚠ {e(aviso)}</div>' if aviso else ""
-    if x.get("plano"):
-        aviso += f'<div class="option-card-desc" style="margin-top:7px"><b>Plano y bestias:</b> {e(x["plano"])}</div>'
+    for campo, rotulo in (("reino", "Reino"), ("creencias", "Creencias")):
+        if x.get(campo):
+            aviso += f'<div class="option-card-desc" style="margin-top:7px"><b>{rotulo}:</b> {e(x[campo])}</div>'
+    choque = None
+    if clave == "dios":
+        choque = u.advertencia(pj["familia"], x["id"])
+    elif clave == "familia":
+        choque = u.advertencia(x["id"], pj["dios"])
+    if choque:
+        aviso += f'<div class="disorder-row">⚠ {e(choque)}</div>'
     chip = f'<div class="chosen-badge" style="margin-top:7px">{marca}</div>' if marca else ""
     fondo = ""
     if x.get("color"):
@@ -225,6 +236,12 @@ def tarjeta(x, clave, activo, bloqueada, badge, multiple, opcional, marca):
              f'<div class="option-card-desc">{e(x["desc"])}</div>{aviso}{chip}</div><div class="arrow-btn">→</div></div>')
         st.button(f"Elegir {x['name']}", key=f"pick_{clave}_{x['id']}", on_click=marcar,
                   args=(x["id"], multiple, opcional), disabled=bloqueada)
+    if activo and choque:
+        st.warning(choque, icon="⚠️")
+    if x.get("historia"):
+        with st.expander(f"Leer la historia completa de {x['name']}"):
+            for parrafo in x["historia"]:
+                html(f'<p class="option-card-desc">{e(parrafo)}</p>')
 
 
 def pantalla_lista(clave):
@@ -239,7 +256,7 @@ def pantalla_lista(clave):
         "familia": ("Linaje", "Elige tu Familia.", "Las grandes casas del Imperio, cada una con su propia doctrina y especialidad.",
                     u.FAMILIAS, "familia", True, "Confirmar familia"),
         "dios": ("Panteón del Ánimus", "Elige tu Dios.", "Las veinte deidades surgidas tras la Guerra de los Tres Cielos.",
-                 u.DIOSES, None, True, "Confirmar dios"),
+                 u.DIOSES, "dios", True, "Confirmar dios"),
         "aura": ("Naturaleza del Aura", "Reclama tu Poder.", "", u.AURAS, "aura", False, "Confirmar invocadores"),
         "subrace": (f"{raza['name']} — Variantes" if raza else "", f"Elige tu tipo de {raza['name']}." if raza else "",
                     "", raza.get("subraces", []) if raza else [], None, False, "Confirmar variante"),
@@ -254,7 +271,7 @@ def pantalla_lista(clave):
             html('<div class="aura-note"><strong>Amalgamas:</strong> puedes elegir hasta dos tipos. '
                  'Un tercero desgarraría tu mente.</div>')
         if clave in ("familia", "dios"):
-            etiqueta = "Filtrar por nombre o " + ("dominio" if clave == "dios" else "especialidad")
+            etiqueta = "Filtrar por nombre o " + ("palabra clave" if clave == "dios" else "especialidad")
             filtro = st.text_input(etiqueta, key=f"filtro_{clave}").strip().lower()
             lista = [f for f in lista
                      if filtro in " ".join([f["name"], f.get("subtitle", ""), *f["tags"]]).lower()]
