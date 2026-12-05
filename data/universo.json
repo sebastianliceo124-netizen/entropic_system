@@ -285,7 +285,15 @@
    ],
    "tagStyle": "coral",
    "desc": "La segunda familia mas grande del Animus, reconocida por sus predominantes ojos purpuras exclusivos de su sangre, descendientes de La Mayor y La Amante, la familia mas cercana en términos sanguíneos a La Eterna y cuya doctrina es bastante simple, ataques frontales, numerosos y salvajes pues su confianza en su poder bruto nace de su propia sangre heredada por los mismos dioses.",
-   "badge": "familia_dathil.png"
+   "badge": "familia_dathil.png",
+   "creencias": "Suelen creer libremente en casi todos los dioses con mayor aceptacion a La Mayor, el unico dios que se ve regular en esta familia es El Hermoso y El Mentiroso, no es que no puedan creer pero es muy raro.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": [
+    "hermoso",
+    "mentiroso"
+   ]
   },
   {
    "id": "sharran",
@@ -295,7 +303,12 @@
    ],
    "tagStyle": "",
    "desc": "La familia mas numerosa del Animus, descendientes del Dios de la Guerra y la Diosa de la Sanacion, por su sangre circula, pese al alto mestizaje, el devorador del mundo, una invocación de rasgo hereditaria que corona a la nueva cabeza de la familia siempre que aparece. Su doctrina es la guerra de gerrillas, la ocultación, el sabotaje, la infiltración y la desestabilización mediante ataques a recursos, suministros e infraestructura clave.",
-   "badge": "familia_sharran.png"
+   "badge": "familia_sharran.png",
+   "creencias": "No les interesa en que creer, al final todos responden a Shar hasta cierto punto asi que no discriminan a nadie.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "illumin",
@@ -305,7 +318,14 @@
    ],
    "tagStyle": "teal",
    "desc": "La mas grande concentración de fungis de la galaxia, mas no una exclusiva, la familia Illumin nace en honor a un dios cuyo papel en la liberación de fungis y dríades marco para siempre su memoria y los ha llevado a asumir la doctrina de la resistencia, el levante de fortalezas impenetrables y la creación de los acorazados mas resistentes y lentos del imperio. No todos los Illumin son fungis, pero todos los fungis son Illumin, aunque sea en el corazon.",
-   "badge": "familia_illumin.png"
+   "badge": "familia_illumin.png",
+   "creencias": "Creen en El Primero y La Mayor, pero no mucho mas, discriminan un poco a aquellos que creen en La Pura y El Mentiroso porque consideran que la esperanza es herramienta del desastre.",
+   "rechaza": [
+    "pura",
+    "mentiroso",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "tynnaz",
@@ -315,7 +335,14 @@
    ],
    "tagStyle": "",
    "desc": "Se dice que La Resiliente pario a esta familia por obra divina, quizás un parto mas allá del plano mortal que ha dado a luz varios de los mas extrovertidos y colaborativos humanos de la galaxia, Animas, Elfaris, Imperos… todo el que nace Tynnaz, nace listo para colaborar con sus pares en la doctrina de la familia: Las escuadras. Pequeños grupos de soldados expertos en todo o tanto como les es posible.",
-   "badge": "familia_tynnaz.png"
+   "badge": "familia_tynnaz.png",
+   "creencias": "Creen principalmente en El Charlatan y La Resiliente, aunque no discriminen a nadie, ven con malos ojos a los creyentes de El Mortal pues sienten que ese dios es una amenza contra la estabilidad y la politica imperial.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": [
+    "mortal"
+   ]
   },
   {
    "id": "kimmon",
@@ -325,7 +352,13 @@
    ],
    "tagStyle": "coral",
    "desc": "La Olvidada asumió el rol de la deidad de aquellos provenientes del desierto que, como los fungis, habían sido liberados tiempo atrás, la familia dríade por excelencia posee una doctrina que refuerza toda la idea detrás de ellos y los Illumin, el complementarse mutuamente. La guerra de asedio es su especialidad, no hay familia en la galaxia que les haga frente en esto salvo los Illumin con quienes entrenan siempre en aras de la perfeccion mutua.",
-   "badge": "familia_kimmon.png"
+   "badge": "familia_kimmon.png",
+   "creencias": "Creen principalmente en La Solitaria, El Primero, El Sacrificado y La Mayor, aunque creer en La Mayor no significa que la respetan, son una familia que acepta su existencia y culto, aceptan que es necesario, pero no son devotos y mas bien odian a los creyentes fervientes de La Mayor como los Dathil, los Sharran o toda persona que crea ciegamente en aquella que para ojos de los Kimmon, anestecio con fe a toda la humanidad aprovechandose de El Primero, de La Solitaria y El Sacrificado.",
+   "rechaza": [
+    "mayor",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "duplessis",
@@ -335,7 +368,15 @@
    ],
    "tagStyle": "coral",
    "desc": "Una guerra devasto a toda la humanidad y entre aquellos que casi someten su libertad se encuentran los Du Plessis quienes, ahora perdonados aceptan mancharse las manos con su doctrina de la guerra química. Entienden que no son los buenos ni los malos, pero alguien debe defender al imperio, alguien debe usar las armas que nadie mas quiere, alguien debe purificar a los que difieran con aquel que gobierna desde el trono de aurita.",
-   "badge": "familia_duplessis.png"
+   "badge": "familia_duplessis.png",
+   "creencias": "Discriminan y odian a todo el que crea en El Gentil, El Mortal y La Pura, pero por conveniencias, aceptan a regañadientes a los Dillan con quienes discuten porque la mayoria de Elfaris aunque ateos, aceptan creer en parte en El Hermoso.",
+   "rechaza": [
+    "gentil",
+    "mortal",
+    "pura",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "nkosi",
@@ -345,7 +386,31 @@
    ],
    "tagStyle": "purple",
    "desc": "Lideraron el casi exterminio de toda la humanidad desde el bando opresor, pero una mente invaluable los rescato del resultado de juicios injustos, han afrontado la redención por medio de los conocimientos genéticos y han llevado al culmen medico a todo el imperio, en las sombras, todo lo que han dado al imperio lo han convertido en la doctrina del terror, aquella que solo nace para defender las libertades mas profundas a cualquier coste.",
-   "badge": "familia_nkosi.png"
+   "badge": "familia_nkosi.png",
+   "creencias": "Principalmente ateos, pero detestan con toda su alma a los creyentes de La Mayor, a los demas solo los ven como seres inferiores, de creer en algun dios, siempre sera en El Hermoso.",
+   "rechaza": [
+    "mayor",
+    "devastadora"
+   ],
+   "recelo": [
+    "gentil",
+    "amante",
+    "resiliente",
+    "curadora",
+    "primero",
+    "charlatán",
+    "solitaria",
+    "sacrificado",
+    "poderoso",
+    "mentiroso",
+    "navegante",
+    "olvidado",
+    "temerario",
+    "mortal",
+    "regente",
+    "convergente",
+    "pura"
+   ]
   },
   {
    "id": "priestiris",
@@ -355,7 +420,16 @@
    ],
    "tagStyle": "purple",
    "desc": "Aquellos que ansiaban redención para su dios encontraron el propósito mas digno, ser la familia de los brazos abiertos, aquellos que aceptan a cualquiera sin importar su condición a cambio de dos cosas, lealtad al trono de aurita y a la familia, lo cual incluye su doctrina, la guerra de aura. La familia que cria invocadores, mas o menos fuertes pero en el fondo un ejercito mas enfocado en la calidad que en la cantidad.",
-   "badge": "familia_priestiris.png"
+   "badge": "familia_priestiris.png",
+   "creencias": "Deben ser siempre creyentes de Priest, El Mentiroso, no es obligatorio pero es casi un patro entre todos los que llegan a esta familia, por la misma razon, discriminan a los que creen en La Mayor, El Gentil, La Pura y El Convergente pues consideran que todos ellos han manchado la imagen de El Mentiroso, se llevan especialmente bien con los Zaekan por su devocion al otro miembro del dragon, El Hermoso.",
+   "rechaza": [
+    "mayor",
+    "gentil",
+    "pura",
+    "convergente",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "diamanka",
@@ -365,7 +439,13 @@
    ],
    "tagStyle": "coral",
    "desc": "Opresores cuya misión de redencio ha sido la de sembrar el caos, la guerra de trincheras, de multiples frentes y sin objetivo claro a ojos de sus enemigos. confunde y venceras, donde ellos planten el frente mas complejo de un conflicto, no será mas que una simple distracción destinada a gastar recursos innecesarios y abrir brechas en el enemigo.",
-   "badge": "familia_diamanka.png"
+   "badge": "familia_diamanka.png",
+   "creencias": "Creen en El Poderoso, La Regente y los 5 del dragon, consideran que La Eterna usurpo el lugar en el trono que le pertenecia a La Regente y La Mayor tomo el lugar divino que le pertenecia a El Poderoso, discriminan a todo el que crea en La Mayor pues para ellos no es religion, es politica.",
+   "rechaza": [
+    "mayor",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "cissoko",
@@ -375,7 +455,12 @@
    ],
    "tagStyle": "teal",
    "desc": "Se dudo de su participación en el intento de exterminio de toda la humanidad previa al imperio, aun asi se comprometieron a conseguir su redención e impulsaron su doctrina al servicio del trono de aurita: La disrupción, el análisis, la detección de puntos claves y brechas, ataques precisos y quirúrgicos capaces de causar el caos en las filas enemigas con tan solo un único ataque devastador.",
-   "badge": "familia_cissoko.png"
+   "badge": "familia_cissoko.png",
+   "creencias": "Creen en el Poderoso principalmente y por el peso de su apellido, aceptan sin discriminar a ningun dios.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "ndior",
@@ -385,7 +470,12 @@
    ],
    "tagStyle": "",
    "desc": "Durante sus juicios negociaron con todas las familias, sabían que saldrían librados aunque sea por poco y querían no solo un puesto especial en el consejo, sino una doctrina simple que todas las familias se pelearían: Administración. La capacidad de gestionar infinitos números para ataques perfectos y adaptables, nulo mal gasto de recursos y donde cada proyectil de plasma esta perfectamente calculado.",
-   "badge": "familia_ndior.png"
+   "badge": "familia_ndior.png",
+   "creencias": "Principalmente ateos pero son mas amables que otras familias elfaris, al menos no discriminan a los creyentes de los demas dioses y de las pocas familias elfaris que no sienten la obligacion de creer en El Hermoso, simplemente no creen en general.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "pretorius",
@@ -395,7 +485,15 @@
    ],
    "tagStyle": "purple",
    "desc": "Abogaron por su absolución en los juicios y a cambio de un periodo de prueba de lealtad se salvaron de un exterminio inminente. Llenos de rencor contra aquellos que trataron de empujar los peores resultados de su juicio han prometido enemistad eterna hacia los Raeshan eligiendo la doctrina del contraespionaje, la falsificación de datos, el hackeo y el sabotaje de los sistemas enemigos.",
-   "badge": "familia_pretorius.png"
+   "badge": "familia_pretorius.png",
+   "creencias": "Aceptan a la mayoria de dioses salvo a: La Mayor, El Mortal y El Gentil, aunque principalmente son ateos, discriminan a los creyentes de estos tres dioses y aunque tienen a su propio dios menor de la sangre, aceptan creer solo en El Hermoso.",
+   "rechaza": [
+    "mayor",
+    "mortal",
+    "gentil",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "kondjira",
@@ -405,7 +503,27 @@
    ],
    "tagStyle": "coral",
    "desc": "Aquellos que rechazaron la idea de rendirse y fue solo al borde del exterminio que aceptaron sus juicios y eventual unión al imperio, su eterno rencor al Animus los ha llevado a elegir la doctrina de las emboscadas, atraer a todos sus enemigos a trampas, capturándolos o eliminándolos con emboscadas perfectas nacidas de las perfectas lecturas del entorno que poseen.",
-   "badge": "familia_kondjira.png"
+   "badge": "familia_kondjira.png",
+   "creencias": "Creen en los 5 del dragon como casi todas las demas familias elfaris, El Mentiroso, El Hermoso, El Temerario, El Navegante y El Olvidado, por lo demas, ven con malos ojos a los creyentes de los demas dioses, discriminan pero poquito.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": [
+    "mayor",
+    "gentil",
+    "amante",
+    "resiliente",
+    "curadora",
+    "primero",
+    "charlatán",
+    "solitaria",
+    "sacrificado",
+    "poderoso",
+    "mortal",
+    "regente",
+    "convergente",
+    "pura"
+   ]
   },
   {
    "id": "raeshan",
@@ -415,7 +533,15 @@
    ],
    "tagStyle": "teal",
    "desc": "Nacieron como un movimiento político que ansiaban mantener vigilado y controlado el poder del imperio pese a, en el fondo, convertirse en parte del poder. Su guerra es el espionaje, ya no solo la infiltración perfecta, sino la capacidad de desaparecer a ojos de sus enemigos, de escalar dentro de las estructuras y jerarquías de sus oponentes para decapitar el poder a gran escala y tomarlo sin resistencia, como si nada hubiese pasado.",
-   "badge": "familia_raeshan.png"
+   "badge": "familia_raeshan.png",
+   "creencias": "Principalmente creyentes de El Mortal, pero tampoco discriminan a los demas por sus creencias, solo se burlan un poco de aquellos que creen en La Mayor y en El Hermoso, les parece gracioso.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": [
+    "mayor",
+    "hermoso"
+   ]
   },
   {
    "id": "laeran",
@@ -425,7 +551,13 @@
    ],
    "tagStyle": "",
    "desc": "Nacidos de aquellos agotados de la guerra han elegido el arte y sus sueños por encima de la defensa de la humanidad, lamentablemente esa ultima no es una elección y ante la encrucijada presentada, eligieron los acorazados. No los resistentes, sino los veloces, los precisos y los pequeños, acorazados incluso diseñados para pilotearse por una única persona como servoarmaduras de gran tamaño.",
-   "badge": "familia_laeran.png"
+   "badge": "familia_laeran.png",
+   "creencias": "Discriminan a los Zaekan y a los que crean en el Hermoso, pero en el fondo ansian ser reclamados por El Hermoso, aunque creen en La Regente, no son muy convencidos porque siendo una familia artistica, se sienten limitados por cargar con el nombre de la Diosa del gobierno.",
+   "rechaza": [
+    "hermoso",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "novikov",
@@ -435,7 +567,12 @@
    ],
    "tagStyle": "purple",
    "desc": "No falsifican la información, pero si la manipulan, controlan el relato pues su guerra no se lucha con armas o soldados, se lucha desde un teclado y la prensa, a veces sirviendo al imperio dando las noticias correctas y otras, desestabilizando planetas por medio del miedo y el caos de las falsas noticias y sus consecuencias psicológicas que, por suerte, ellos también están capacitados para atender.",
-   "badge": "familia_novikov.png"
+   "badge": "familia_novikov.png",
+   "creencias": "Les da un poco igual todo, creen en El Convergente y La Mayor, no discriminan a los demas no porque no tengan razones, simplemente tienen cosas mas importantes que hacer.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "dillan",
@@ -445,7 +582,17 @@
    ],
    "tagStyle": "teal",
    "desc": "Gracias a la diosa de la pureza e inocencia quien asumió su silla en la fundación del imperio, su posición es particular, no luchan, no planean, no odian sino mas bien, aman. Su guerra es contra la muerte misma, su gente busca curar todo lo que puedan y ofrecen la sanidad al imperio entero, amigo o enemigo, todos merecen sobrevivir, todos merecen una segunda oportunidad, cueste lo que cueste.",
-   "badge": "familia_dillan.png"
+   "badge": "familia_dillan.png",
+   "creencias": "Creen principalmente en La Pura y discriminan sutilmente a los que creen en: La Regente, El Convergente, La Mayor, El Mentiroso y El Temerario porque las filosofias de estos creyentes chocan con la ideologia de los Dillan.",
+   "rechaza": [
+    "regente",
+    "convergente",
+    "mayor",
+    "mentiroso",
+    "temerario",
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "zaekan",
@@ -455,7 +602,12 @@
    ],
    "tagStyle": "",
    "desc": "Buscando mejorar la imagen del que se volvería el dios del arte, eligieron una filosofía completa que los definiría: Todo Es Arte. Es a raíz de esta filosofía que su doctrina, la guerra marcial se ha visto empapada por la idea del honor, del respeto y el espectáculo, brillan como pocos en el campo de batalla, no les aterra que sus enemigos sepan sus movimientos y tratan la batalla con la misma euforia que con la musica o la pintura.",
-   "badge": "familia_zaekan.png"
+   "badge": "familia_zaekan.png",
+   "creencias": "Principalmente creyentes de El Hermoso, por raro que parezca, no discriminan a nadie, aceptan todos los cultos y en el fondo, solo admiran el choque entre familias, razon por la que se unieron al amarillo, para tratar de poner a prueba la fuerza en lucha de cada familia sin limites por toda la galaxia.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "gahel",
@@ -465,7 +617,12 @@
    ],
    "tagStyle": "teal",
    "desc": "Alguien debia estudiar a los dioses, a sus doctrinas, ritos y cultos. Esta familia nace para las tareas teologicas del imperio, ansían comprender la divinidad y usarla al servicio de la humanidad, del trono de aurita y de La Eterna. Su guerra es complementaria a su fe y misión, no buscan ganar, sino comprender y limpiar impurezas, no les preocupa el prestigio, sino una misión bien hecha, ya sea la palabra de un dios o la limpieza de un planeta.",
-   "badge": "familia_gahel.png"
+   "badge": "familia_gahel.png",
+   "creencias": "Creen en El Navegante, La Mayor y El Gentil, discriminan a nadie en realidad, son creyentes de sus dioses y respetan creencias ajenas, por raro que parezca.",
+   "rechaza": [
+    "devastadora"
+   ],
+   "recelo": []
   },
   {
    "id": "diallo",
@@ -475,7 +632,10 @@
    ],
    "tagStyle": "purple",
    "desc": "Primero opresores, luego liberadores, luego traidores y en la actualidad, el pilar tecnológico de toda la humanidad, una familia rechazada y despreciada por todas las demás pero, tan necesaria que en el fondo es intocable, son el culmen tecnológico del imperio a la par de cualquier otra familia científica, son el motor económico y mas importante, son aquellos que, desde la lejania, devastan fuerzas enemigas con la guerra a distancia.",
-   "badge": "familia_diallo.png"
+   "badge": "familia_diallo.png",
+   "creencias": "Creen en todos los dioses, no discriminan a nadie pero adoran con fervor a La Devastadora, la aman como la madre de toda la familia y la adoran con el cariño de un niño, por eso mismo todas las familias discriminan a los Diallo y a los creyentes de la Devastadora, por ofrecer un amor tan profundamente infantil sin sentido detras, en el fondo ser Diallo es casi sinonimo de ser creyente de La Devastadora y quizas por eso son la familia mas avanzada cientificamente... quizas si el imperio aceptara a aquella de la ciencia...",
+   "rechaza": [],
+   "recelo": []
   }
  ],
  "auras": [
@@ -775,164 +935,408 @@
  ],
  "dioses": [
   {
-   "name": "La Mayor",
+   "name": "La Mayor (Pury)",
    "subtitle": "Creación y destrucción",
    "desc": "Ánima canina de ojos amatista que descubrió cómo ascender, puso fin a la Guerra de los Tres Cielos y lideró a los exterminadores en la Era de la Monstruosidad. Es la madre de todos los dioses y creadora del Ánimus, dejando a su hija, La Eterna, como emperatriz.",
-   "plano": "Una biblioteca infinita donde cada libro representa una línea temporal futura; sus bestias son los mímicos (libros con ojos que guardan información prohibida).",
    "id": "mayor",
-   "tags": []
+   "tags": [
+    "Creacion",
+    "Destruccion",
+    "Sabiduria"
+   ],
+   "reino": "Una biblioteca infinita sin logica, con estantes flotantes y libros que narran el gran esquema de las cosas, imposibles de leer.",
+   "historia": [
+    "Decir su nombre es algo que no mucho hacen por respeto, es aquella de la creación y la destrucción, se sabe que fue una anima, una canina y que sus ojos fueron de color amatista, fue ella quien dio nacimiento a todos los demás dioses pues se sabe, fue la que descubrió como ascender, fue la que realizo literales milagros por todo el mundo, trajo paz, resolvió tanto conflicto como pudo y finalmente… murió… pero regreso a la vida y concluyo con la guerra de los tres cielos creando finalmente el Animus, ascendiendo al plano divino frente a toda la humanidad y dejando a su hija, La Eterna, como la emperatriz natural de todo el Animus.",
+    "Fue ella quien regreso para liderar a los exterminadores durante la era de la monstruosidad, quien detuvo a esa cosa y la convirtió en esclava de la humanidad gracias a los Xy’Sh.",
+    "Es la mas grande entre los dioses, aquella cuyo plano posee el mayor tamaño, se cree que su reino es uno repleto de libros, una biblioteca como el Parlamentaris pero mas importante, sus libros no hablan del pasado o el presente, sino del gran esquema de las cosas, cada libro representando una línea mas, un futuro único, por ende, la biblioteca se cree que es infinita, los seres de este planos en su mayoría suelen ser pacíficos pero tan poderosos que cualquier ritual de invocación siempre fallara, se requiere de cantidades absurdas de aura para conectar con este plano y se tiene registro de una única vez donde se conecto con este lugar, a cambio se libero a la bestia mas débil de este plano, el mímico, un libro con ojos, lleno de información prohibida y se cree que cada libro de este plano es un mímico que solo se deja leer por La Mayor, es por ello que cuando se libero este ser, asesino a todos los involucrados del ritual y se transformo en otra cosa, no se sabe como se reproducen ni cuantos hay en la galaxia, pero el ministerio del amor los tiene muy en la mira pues… siguen siendo bestias del plano divino."
+   ]
   },
   {
    "name": "El Gentil (Shar)",
    "subtitle": "Garra, valor y honor",
    "desc": "Hermano ciego de La Mayor y antiguo gobernante de la macrociudad de Terra Coronia. Dio origen a la familia Sharran (herederos naturales de Terra y expertos en el aura de Sensor).",
-   "plano": "La Cronia Infinita, versión perfecta de Terra Coronia repleta de coliseos eternos. Sus bestias son fantasmas y seres humanoides pacíficos que buscan combates honorables a muerte para regresar a su plano.",
    "id": "gentil",
-   "tags": []
+   "tags": [
+    "Guerra",
+    "Valor (valioso)",
+    "Honor"
+   ],
+   "reino": "Ciudad infinita, llena de coliseos y festivales de batalla eternos, entrenamiento para que los muertos regresen en el fin de los tiempos a luchar una vez mas.",
+   "historia": [
+    "Sorprendentemente es el dios de la guerra, el valor y el honor, el Glorioso Shar, quizas el dios que tiene mas clara su familia asociada, los Sharran, los herederos naturales de Terra.",
+    "El Gentil nació, como todos los demás, durante y después de la guerra de los tres cielos, su muerte fue aquella que marco el inicio de un legado de honor, valor y principios, todo aquel que hereda el apellido Sharran posee, naturalmente, una ambición de ser como aquel dios que los representa, se sabe también fue el hermano de La Mayor y fue un dios ciego, es por ello que también se considera a los Sharran como la familia experta en el aura de sensor, extender su aura para sentir todo a su alrededor pues si Shar pudo abarcar todo el planeta “según los mitos” ellos deberán de lograr lo mismo.",
+    "La sombra de Shar es inconmensurable y es por ello que la Familia Sharran es… tan especial, llena de honor, obsesionados con el poder y con su lealtad a la hija de La Mayor, La Eterna.",
+    "El reino de Shar se le conoce como “La Cronia Infinita” pues muchos creen que la macro ciudad actual de Terra, Cronia, existe solo porque fue gobernada en su momento por Shar, es por ello que se cree que el reino del Gentil es, básicamente, la versión perfecta de esta macro ciudad, previa a la guerra de los tres cielos, reconstruida y llevada a su máximo esplendor, muchos también creen que en este plano hay infinitos coliseos donde las almas de los creyentes a Shar pelean eternamente por el honor a su dios y ansían, en el fin de los tiempos, regresar a la galaxia para luchar por toda la humanidad.",
+    "Las bestias de este plano son, indiscutiblemente las mas pacificas, suelen ser Ghouls, fantasmas y muchos seres humanoides que en cuanto tocan este plano de la realidad, buscan insasiablemente combatientes que los regresen al plano divino, no pelean o buscan pelear a la fuerza, caminan con calma y buscan tranquilos a los invocadores o guerreros mas fuertes de la galaxia y les piden respetuosamente un combate a muerte para quizas, regresar… es por ello que estos seres siempre están vigilados por el ministerio del amor, pero tampoco suelen ser una alerta roja instantánea, muchos de los Domine mas poderosos de hecho suelen ir ansiosos a cazar a estos seres pues es una forma excelente de probar su fuerza, honor y valía."
+   ]
   },
   {
-   "name": "La Amante",
+   "name": "La Amante (Dahl)",
    "subtitle": "Amor, confianza y lealtad",
    "desc": "Pareja de La Mayor y una de las tres madres de La Eterna. Fundó la familia Datil (caracterizada por altos índices de elfaris/ánimas y ojos púrpuras), la última en unirse al Ánimus cuando ella falleció de forma natural. Sus ritos matrimoniales se celebran frente al océano.",
-   "plano": "Las Nupcias Eternas, un jardín coronado por el árbol del Diluvio (cuya savia de oro rosa potencia el amor romántico existente). Sus bestias son plantas y flores orientadas al enamoramiento.",
    "id": "amante",
-   "tags": []
+   "tags": [
+    "Amor",
+    "Lealtad",
+    "Confianza"
+   ],
+   "reino": "Jardin incompresible, lugar donde solo hay flores, arboles, una perpetua sensacion de paz y a donde las parejas mas enamoradas terminaran para una eternidad juntos.",
+   "historia": [
+    "Diosa del amor, la confianza y la lealtad… también aquella que fue la amante de La Mayor, se sabe que fue la que sobrevivió de las dos, que fue por intervención divina por parte de La Mayor que obtuvo hijos y finalmente, fue de las tres madres de La Eterna, su nombre se olvido con el tiempo, pero se cree que lo heredo como apellido a toda su familia, los Dathil, aquellos que se caracterizan por su altísima tasa de Elfaris, Animas y todos con ojos purpuras… o casi todos.",
+    "Es gracias a ella misma que esta familia, los Dathil, se convirtió en su época en la llamada “la familia de La Eterna” pues muchos los consideraron casi hermanos de sangre pero pronto asumieron su silla como la ultima familia en unirse al Animus cuando La Amante falleció naturalmente, así entonces se volvieron la familia, sin duda, mas leal a La Eterna, al Animus y a la Mision de La Mayor.",
+    "TODAS las bodas del Animus se suelen realizar según los ritos de La Amante, en costas, riscos o cualquier tipo de lugar con vistas al océano, un vinculo condicional que los ligara para el resto de sus vidas y encomendados a La Amante para, en escencia, durar tanto como el infinito amor entre La Mayor y ella, un vinculo divino.",
+    "Las bodas en el Animus son un evento muy hermoso y espectacular, no se celebran mucho pues son realmente vínculos eternos y cualquier matrimonio, en su muerte, no llegaran a ningún plano de otros dioses, solo a “Las Nupcias Eternas” el plano de La Amante.",
+    "Un jardín imposible, con flores tan hermosas que son incapaces de comprender con mentes mortales, un lugar tan absolutamente precioso que, de verlo en vida, morirías de la mas profunda locura.",
+    "Aquí todos los matrimonios vivirán en eternas nupcias, no hay conflictos, no hay discusiones, solo amor puro e infinito.",
+    "Es por ello que las bodas no son comunes en el Animus, solo las parejas mas apasionadas y convencidas de lo que aspiran en el mas allá se casan y encomiendan a La Amante pues, una eternidad compartida con alguien es algo que no todos pueden asumir.",
+    "Las bestias de este plano son… plantas… flores, arboles y todo tipo de plantas cuyo único propósito es el enamoramiento, el néctar y la savia de todas estas plantas suelen provocar un profundo estado de enamoramiento pero no como tu crees, si ya tienes amor por alguien, potenciara ese amor, si no sientes amor por nadie, amor romántico… nada de esto te afectara, es por ello que en las bodas del animus se entregan ramos traídos de este plano y se bebe la savia del “Diluvio”, el árbol que corona el jardín de La Amante, un árbol de un tamaño infinito y cuya savia baja constantemente por sus hojas de oro rosa.",
+    "Cuando se pronuncian los votos en los matrimonios, se concluye con un sorbo de esta savia servida en sus propias hojas, usualmente el sacerdote de la Amante que realiza los rituales para traer estos elementos es el único que posee la bendición de poder vislumbrar, por unos instantes, el plano divino, muchos de ellos declaran que luego de terminar las ceremonias siempre se olvidan de lo que vieron, pero que en el fondo, saben que hay al otro lado y por ello, jamás afrontaran con miedo las ceremonias."
+   ]
   },
   {
-   "name": "La Resiliente",
+   "name": "La Resiliente (Tyna)",
    "subtitle": "Estabilidad, silencio y calma",
    "desc": "Sobrevivió a la Guerra de los Tres Cielos y ascendió tras meditar sobre la destrucción y la muerte de El Charlatán, inaugurando a la familia Tinas. Es considerada la deidad más ausente porque busca que sus fieles (principalmente monjes) hallen su propia paz interior.",
-   "plano": "Una sabana infinita habitada por animales pacíficos originarios de Terra.",
    "id": "resiliente",
-   "tags": []
+   "tags": [
+    "Silencio",
+    "Calma",
+    "Estabilidad"
+   ],
+   "reino": "Sabana infinita donde los muertos vagan en el silencio y la calma del mas alla, buscando las respuestas a los dolores de la humanidad para darle a los vivos gotas de alivio.",
+   "historia": [
+    "Diosa de la estabilidad, el silencio y la calma, fue ella quien inauguro la familia Tynnaz y cuyo nombre, similar al de Dahl, se perdió con el tiempo, La Resiliente fue de las pocas que sobrevivió a la guerra de los tres cielos y fue en ese momento donde se convirtió en lo que es, aquella que representa la calma, la estabilidad y el silencio, se cree que fue ella quien, destruida por la guerra, medito hasta ascender a la divinidad y dejo detrás de si a toda una familia, leal hasta la medula a La Eterna pero por sobre todo, una filosofia de resistencia ante cualquier adversidad.",
+    "El plano divino de la Resiliente se cree que es una savana infinita, llena de animales que antes pertenecian a Terra, pero que son totalmente pacíficos, o eso se cree, este plano es quizas de los menos explorados, no ha salido nunca una sola de sus bestias y realmente tampoco se ha vislumbrado el mismo plano, lo único que se sabe es que le resas a La Resiliente si tu vida se ha acabado, cuando todo se desmorona, cuando todo en tu vida pierde el sentido pero consideras que aun no debes morir, te encomiendas a La Resiliente, meditaras, buscaras la paz, la calma, el silencio y la estabilidad que ella debe darte.",
+    "Muchos consideran que esta diosa es, sin duda, la mas ausente pues por mucho que te encomiendes, jamás te dará la calma o la paz que ansias, pero otros dicen que esto es lo que la Resiliente ansia, que encuentre tu propia paz, tu propia calma y es por ello que los mas fieles a esta diosa son en escencia monjes que jamás dudaran de su lealtad La Resiliente."
+   ]
   },
   {
-   "name": "La Curadora (Dina)",
+   "name": "La Curadora (Dyna)",
    "subtitle": "Sanidad, cuidado al prójimo y misericordia",
    "desc": "Pareja de Shar; cuidó a los Sharran tras su muerte y restauró la vida y las junglas en Terra después de la guerra. Médicos y seguidores abren portales mediante la fe para invocar sus aguas sanadoras.",
-   "plano": "Un océano de aguas curativas. Sus bestias principales son las ballenas cósmicas (grabadas con constelaciones), que viajan por el espacio curando heridos y guiando a los moribundos.",
    "id": "curadora",
-   "tags": []
+   "tags": [
+    "Sanacion",
+    "Misericordia",
+    "Cuidado"
+   ],
+   "reino": "Mar de bienestar, un mar de costas cuyas aguas y criaturas solo infunden salud, sanacion o misericordia si no hay salvacion.",
+   "historia": [
+    "La diosa de la Sanidad, el cuidado al prójimo y la misericordia, fue la pareja del mismísimo Shar y fue ella quien cuido a los Sharran cuando El Gentil murió, ella recupero Terra, el paramo muerto que era este planeta cuando la guerra acabo se convirtió en lo que es hoy gracias a ella, las junglas de Terra son lo que son gracias a Dyna pues su familia, los mismos sharran, asumieron la tarea del honor y el eterno cuidado, gracias a ellos es que bueno, tenemos los nombres tambien de ambos dioses, Shar y Dyna.",
+    "Su plano es quizas el mas interesante, muchos creen que es un océano perfecto, de colores imposibles y aguas sanadoras, aquellos que se encomiendan a Dyna, principalmente Domines, Damnatus o Concordes médicos suelen usar su fe para traer las aguas de este Oceano, muchas veces solo basta con eso, fe.",
+    "Un portal se abrirá y gotas, el rocio de una costa tocara a los moribundos para sanarlos al acto, sus bestias son peces o animales marinos cuya presencia trae calma y salud a quienes están cerca y por ello, son de las únicas bestias que a veces abren brechas ellas mismas.",
+    "Los sacerdotes o seguidores de Dyna no suelen realizar rituales, solo con su fe abren portales y dan paso a distintas bestias pero el ministerio del amor, las deja pasar, esto porque muchas veces estas bestias son incapaces de causar daño y porque son extrañas bestias que… bueno, pueden abrir portales para regresar al plano divino.",
+    "Las bestias mas comunes y de las mas amadas en el Animus son las ballenas cósmicas, no es raro ver portales abriéndose en medio del vacio sideral y que una ballena con constelaciones y cúmulos gravados en sus pieles nade por el vacio del espacio, traiga salud a los heridos y paz a los moribundos para llevarlos con calma al plano de La Curadora donde podrán descansar en paz y muchos creen, se convertirán en bestias que regresaran a nuestro plano material para regresar parte de esa salud y misericordia que alguna vez recibieron."
+   ]
   },
   {
-   "name": "El Primero (Ilu)",
+   "name": "El Primero (Illu)",
    "subtitle": "Altruismo, iluminación y autoconfianza",
    "desc": "Fue el primer humano en ascender siguiendo los pasos de La Eterna. Actúa como moderador y juez tras la muerte, custodiando las puertas del plano divino y decidiendo el destino de las almas; sus fieles integran la divina fiscalía.",
-   "plano": "El umbral frente al plano divino; es el reino más simple y carece de bestias.",
    "id": "primero",
-   "tags": []
+   "tags": [
+    "Altruismo",
+    "Iluminacion (Espiritual)",
+    "Justicia"
+   ],
+   "reino": "Las puertas de la divinidad, una sala con un trono y una titanica puerta doble donde Illu juzga quienes pueden o no cruzar a ser dioses si realizaron los ritos o simplemente determinar a que reino va cada muerto y si lo merece, quienes mueren como creyentes de Illu se convierten en la divina fiscalia.",
+   "historia": [
+    "Dios del altruismo, la Iluminacion y la auto confianza… es quizas el dios que menos seguidores tiene pero a su vez, de los mas importantes entre los 20, en su época se dice que La Eterna creo los pasos para ascender a la divinidad y que fue Illu quien cofirmo la teoría ascendiendo primero que todos los demás, también se dice que por ello, asumió el papel mas importante de los dioses, volverse el umbral a pasar para convertirse en un dios.",
+    "Se le llama el primero por ser, bueno, el primero en ascender, el primero en tocar la divinidad, el primero entre iguales pero mas importante, por ser el primero que te encuentras al otro lado.",
+    "Illu es un moderador, es quien decide a donde va cada alma, a donde se dirige cada muerto, es quien decide tu destino tras la muerte y claro, quien abre o cierra las puertas de la divinidad.",
+    "Muchos consideran que no existen nuevos dioses (a excepción de los metafísicos pero eso tiene una explicacion) por que Illu se encuentra sentado en un trono frente a las puertas del plano divino, impidiendo la entrada a cualquiera que ansie el poder de un dios y no cumpla con sus requerimientos ¿Cuáles? No se saben *se interrumpe con un glitch*",
+    "No ansiar la divinidad",
+    "Acceder a la divinidad por un accidente humano",
+    "*Glitch*",
+    "Y la cosa es que aquellos que se encomiendan a Illu son, principalmente, aquellos que buscan ser jueces del Animus, aquellos que ansían el ministerio de la paz, la justicia, ayudar al prójimo desde la normativa del Animus y claro, los Illumin, quizas otra de esas familias que, aunque leales al Animus como pocas.",
+    "El plano de Illu se sabe que es el mas simple, aquella puerta que custodia, tantos idiotas han ansiado la divinidad que es el único plano que se conoce y sus bestias… no existen, no hay bestias que provengan de este plano pero en el fondo, tampoco importa, si eres creyente del primero y asiciendes a su reino al morir, seras parte de la divina fiscalia del otro lado ¿que quiero decir? Bueno, ya lo entenderas..."
+   ]
   },
   {
-   "name": "El Charlatán",
+   "name": "El Charlatán (Leol)",
    "subtitle": "Palabra, oratoria, estrategia política y transparencia",
    "desc": "Murió antes de la guerra y su fallecimiento marcó profundamente a La Resiliente. En los juicios tras la muerte actúa como abogado defensor y ofrece una segunda oportunidad a quienes reconocen sus errores.",
-   "plano": "Un camino de tránsito entre las puertas de Ilu y los demás planos. Sus bestias (chatos, luminos, alboranes, nimbos y traves) son almas redimidas que pierden sus recuerdos para acompañar y dar paz a humanos atormentados.",
    "id": "charlatán",
-   "tags": []
+   "tags": [
+    "Oratoria",
+    "Carisma",
+    "Redencion"
+   ],
+   "reino": "~Desconocido~ solo se sabe que aquellos que aspiran a su reino se transforman en las bestias de compañía de la humanidad.",
+   "historia": [
+    "Dios de la palabra, dios de las intrigas políticas y la oratoria, quizas el dios mas popular entre los Ordos justo después de El Mentiroso y La Regente.",
+    "Su nombre se ha perdido con el tiempo, pero se sabe muy bien que fue este dios el ultimo clavo en el ataud de la vida de La Resiliente, se cree que esta se convirtió en aquella de la calma, del silencio y de la estabilidad por la muerte de El Charlatan pues este fue… toda su vida, toda su razón de ser.",
+    "El Charlatan es el dios de los políticos, o de la gran mayoría, se dice que fue de los primeros en morir incluso antes de la guerra pero mas importante, fue de cierta forma un constante recordatorio de lo que significa ser político, alguien que resuelve las cosas mediante la palabra, la estrategia política y sobre todo, la “transparencia”",
+    "Su plano se dice que mas que ser un destino, es un camino entre dos puntos, entre las puertas de Illu y los demás planos pues, al morir, Illu te juzgara y decidirá a donde debes ir, eso es lo que vimos antes pero tambien hace una ultima cosa, juzgar si mereces ir o no, es el juez y aquellos encomendados a Illu la fiscalia encargada de tu caso, el charlatan entonces es tu abogado...",
+    "Si fuiste un guerrero pero no tenias honor y aun así aspirabas a ingresar al plano del Gentil… lo mas probable es que te quedes en este juicio eternamente, viendo tu vida una y otra vez, viviendo ese sutil momento donde perdiste el acceso al plano al que ansiabas llegar, es este dios entonces el que recuerda a todo el imperio que… bueno, seas consecuente contigo mismo, sepas a donde quieres ir y entiendas tus errores.",
+    "Pero hay una escapatoria: el reconocimiento, si en este bucle infinito eres capaz de reconocer tu error y ofrecerte al Charlatan para enmendarlo es posible que se te conceda una ultima oportunidad, el destino de todo aquel que cree en el charlatan, el camino que todo creyente de este dios ansia: convertirte en una de las bestias del Charlatan, un chato (gato), un lumino (perro), un alboran (loro o aves), un nimbo (roedores) o los inmensos travesios (caballos).",
+    "Todas estas bestias, antiguos humanos que no lograron pasar su juicio pero aceptaron sus errores y pidieron una segunda oportunidad entraran al plano mortal y serán asignadas a un humano atormentado, a alguien que este sufriendo, si te convertiste en una de estas, tu misión es simple, traer paz a la persona, tus recuerdos dejaran de ser accesibles, pero seguirás siendo tu, nunca sabrás que fuiste un humano, nunca recordaras como llegaste a donde aqui, pero sabrás muy posiblemente tu nombre y tendras toda tu personalidad, crearas nuevos recuerdos, nuevos vínculos y cuando hayas cumplido con tu misión, bien podrías acceder finalmente al plano al que aspirabas desde el inicio, recuperaras tus recuerdos, tus pecados y todo tu ser pero el Charlatan se caracteriza por su boca, te dará la opción de seguir como una bestia, de seguir como un animal de compañía espiritual y aunque no lo creas, muchos eligen olvidar lo que fueron a cambio de seguir con sus humanos y cuando estos mueren, una segunda ventana se abrirá, podrás ahora si ascender o en su lugar, quedarte como una bestia eternamente, trayendo paz a los humanos atormentados, si eliges nuevamente la segunda opción… serás transportado a las cercanías de un nuevo humano y volverá a empezar tu misión, solo que ya no habran mas ventanas, vivirás eternamente para traer paz y ya sera siempre tu decisión si quedarte con todos y cada uno de los humanos que acompañas o abandonarlos en cuanto has cumplido tu misión y seguir eternamente compartiendo momentos con cada vez mas personas.",
+    "Desde aquí, la decisión es tuya ;3"
+   ]
   },
   {
-   "name": "La Solitaria",
+   "name": "La Solitaria (Kym)",
    "subtitle": "Soledad, simpleza y retiro tranquilo",
    "desc": "Deidad venerada por quienes han cumplido sus metas vitales y buscan un descanso sereno tras una vida plena (destino que, según se cree, anhela La Eterna al final de sus días).",
-   "plano": "La Gran Estepa, una llanura infinita donde las almas se cruzan cada mil años para compartir un recuerdo inolvidable. Sus bestias son los caminantes errantes, espectros pacíficos que vagan brevemente por la galaxia.",
    "id": "solitaria",
-   "tags": []
+   "tags": [
+    "Soledad",
+    "Memorias",
+    "Paz (Interior)"
+   ],
+   "reino": "La gran estepa, un eterno prado verde donde los muertos vagan solitarios para encontrarse una vez cada mil años, compartir memorias y volver a vagar por mil años mas.",
+   "historia": [
+    "Diosa de la soledad XD, pero también de aquellos que, en el fondo, solo quieren una vida tranquila, solos, alejados.",
+    "Usualmente la gente se encomienda a esta diosa cuando ha concluido todo, cuando ya han logrado todo lo que ellos consideren en esta vida y están listos para el retiro en vida, cuando ya lo único que queda es rumear esos recuerdos de una vida bien vivida.",
+    "Su plano es la gran estepa, una infinita estepa plana, solo cielo y pasto, una eternidad llena de simpleza y calma, profunda soledad y caminar por el infinito para esporádicos encuentros con los demás, se cree solo te cruzaras con alguien cada mil años y por ello, este plano esta dedicado, cómicamente, a valorar cada momento, cada encuentro, a que si una vez cada mil años te ecuentras con alguien, ese momento sea imposible de olvidar, puedan compartir memorias y eventualmente, separarse para vagar por mil años mas.",
+    "Este plano no es para todo el mundo, esta diosa no es para todo el imperio, es una diosa para un grupo muy especifico de personas, para un propósito muy especial y muchos creen que, bueno, La Eterna ansia que el fin de su vida sea en este plano.",
+    "Las bestias de este plano son los mismos muertos, los caminantes errantes, a veces cuando una brecha de este plano se abre, un espectro casi fantasmal camina sin rumbo, no aquejado, solo con calma ansiando encontrarse con alguien que lo pueda ver para, bueno, compartir un momento inolvidable en la infinidad del tiempo y tras compartirlo, muchas veces este caminante simplemente se desvanece para regresar al plano divino."
+   ]
   },
   {
-   "name": "El Sacrificado",
+   "name": "El Sacrificado (Gohng)",
    "subtitle": "Martirio, penitentes y quienes han perdido la fe o fueron usados como piezas prescindibles",
    "desc": "Fue empleado como sacrificio por La Mayor durante la Guerra de los Tres Cielos para asegurar la victoria. Ampara a quienes sufren en vano o niegan a las demás deidades.",
-   "plano": "El Limbo, refugio de descanso para los mártires. Sus bestias son cuervos hechos totalmente de sombra que buscan por la galaxia a quienes pronto descansarán en su reino.",
    "id": "sacrificado",
-   "tags": []
+   "tags": [
+    "Martirio",
+    "Desesperanza",
+    "Vano"
+   ],
+   "reino": "Limbo, un lugar donde los que perdieron la fe, fueron usados como herramientas o aquellos que mueren en la desesperanza de sentir que todo fue en vano vienen a vagar por la eternidad",
+   "historia": [
+    "Dios del martirio, los penitentes y los que buscan de regreso el abrazo de cualquier dios. Esta deidad es… la dedicada a aquellos que han perdido toda la fe, aquellos que no solo dudan de todos los dioses sino que los niegan, aquellos que se alejan del abrazo religioso del Animus siempre serán amparados por El Sacrificado, no solo ellos, también aquellos que han sido usados como simples engranajes dispensables, aquellos que han sufrido, que sufren… en vano, que son usados como papel por otras personas.",
+    "Su plano es… el limbo, un espacio donde iran todos aquellos que crean o no en este dios, todos aquello que, dentro de todo, acepten sus penitencias y martirios sabiendo que, bueno, no sera para siempre.",
+    "Este dios no es muy conocido, pero se sabe de su historia que, en escencia fue usado por La Mayor en cierto punto de la guerra de los tres cielos, no se sabe si El Sacrificado estuvo de acuerdo o por el contrario, desconocia ser un sacrificio a cambio de ganar la guerra, pero al final se convirtió en el símbolo en donde se refugian todos aquellos que no solo lo han perdido todo, sino que han sido bendecidos con el sufrimiento y el profundo dolor a cambio… de nada. O quizas si haya algo detrás de ese dolor, pero aquellos que llegan a los brazos de El Sacrificado puede que nunca lo sepan, al final morirán con profundo dolor, aceptando o no lo que les sucede, negando la presencia y su fe en cualquier deidad y finalmente rindiéndose sabiendo que no han sido mas que un escalón mas en una subida que nunca termina.",
+    "Las bestias de este plano son únicas, son una espcie de cuervos pero totalmente oscuros y hechos en su totalidad de sombras, similares a los alboranes cuervos del Charlatan pero cuya misión es muy diferente, mientras los alboranes, como el resto de las bestias del charlatan poseen estrellas, cúmulos y paisajes increíbles dentro de si, mientras sus misiones son la paz, los cuervos del Sacrificado solo busca a aquellos que pronto se unirán al limbo, viajan por toda la galaxia buscando a aquellos mártires que pronto podrán descansar y disfrutar de una eternidad de paz y tranquilidad en, bueno… el limbo."
+   ]
   },
   {
-   "name": "El Poderoso",
+   "name": "El Poderoso (Hyp)",
    "subtitle": "Balance y equilibrio absoluto entre vicios y virtudes",
    "desc": "Amante de La Regente y deidad predilecta de los inquisidores. Participa como testigo imparcial en los juicios de Ilu a favor de la fiscalía o de El Charlatán.",
-   "plano": "El Gran Festival, un plano de celebración perpetua (combates, música y placeres) donde las almas que alcanzan el equilibrio perfecto trascienden convirtiéndose en polvo de estrellas.",
    "id": "poderoso",
-   "tags": []
+   "tags": [
+    "Poder (Potenia)",
+    "Virtud",
+    "Equilibrio"
+   ],
+   "reino": "El gran festival, una ciudad que vive en un eterno festival con todos los vicios y virtudes de la vida con una unica mision, equilibrar la vida despues de la muerte para convertirse en polvo de estrellas.",
+   "historia": [
+    "Dios del balance, del equilibrio absoluto, aquel que vela por una vida... bueno, balanceada y que suele entrar como testigo en los juicios del fin, ya sea a favor de la fiscalia o del charlatan. el balance es lo mas importante, el ser humano es un cumulo de vicios y virtudes y ese cumulo, bien equilibrado es aquello que este dios defiende.",
+    "Cuando ganas un juicio donde este dios ha intercedido por ti, no iras al plano que deseas, iras al gran festival, el plano del Poderoso. Aquí tendras libertad de, bueno, pelear, observar combates, disfrutar de la musica, los desfiles, los deportes y tambien de los placeres de la vida traidos hasta el plano divino, aquí podras casi vivir una segunda vida, compartir ideas con aquellos que han terminado también aquí y claro, todo esto partiendo de una idea, estas en una segunda vida infinita, con todos los vicios y virtudes posibles al mismo tiempo... si no mantienes un balance, despidete de este lugar.",
+    "Este dios es sin duda, el predilecto por los Inquisidores, la gran mayoría de estos cree en El Poderoso, siguen sus pautas para efectuar justicia a cada rincón de la galaxia y, aunque les cueste reconocerlo, llevar a sus victimas a los salones de este dios pues para aquellos que han perturbado la paz y el orden civil del imperio, que mejor castigo que afrontar el juicio de Illu hacia el reino del poderoso a la fuerza ¿no? Si lo pasas, es una victoria que el inquisidor jamas se enterara al menos.",
+    "Se sabe que fue el amante de La Regente y muy cercano a la mismísima Amante, lamentablemente su labor en el gran esquema de las cosas fue otra y aunque pequeña, el acepta su labor con orgullo y sin duda, felicidad pues en el fondo, hacer justicia imparcial por los que la merecen es su mayor motivación, eso y ver las estrellas en las que se cree, se convierten los muertos cuando la humanidad que aquí recide finalmente encuentran el balance perfecto, trascendiendo los vicios y las virtudes para convertirse en polvo de estrellas."
+   ]
   },
   {
    "name": "El Mentiroso (Priest)",
    "subtitle": "Esperanza, supervivencia y fuerza de voluntad",
    "desc": "Acusado de haber manipulado al panteón para que ascendiera, aunque su culto sostiene que jamás mintió y que su Libro de las Profecías anuncia el regreso de los dioses y una nueva era dorada.",
-   "plano": "Los Bosques Blancos, foresta habitada por los prihistorians (venados de seis patas y dos bocas cuyos susurros pueden vaciar almas en el plano mortal) y los ularitis (esclavizadores de la verdad).",
    "id": "mentiroso",
-   "tags": []
+   "tags": [
+    "Mentira",
+    "Manipulacion",
+    "Control"
+   ],
+   "reino": "Bosques Blancos, serenos bosques de arboles blancos donde las criaturas todas hablan y forman dialogos complejos, nunca se sabe si realmente dicen la verdad.",
+   "historia": [
+    "Aquel que se cree, manipulo a todo el panteon para caer en la divinidad, pero claro, los mitos son explicitos en esto, el mentiroso los empujo a todos, pero fue Pury quien finalmente acepto caer en la ascencion creyendose mas lista que Priest o que la mismisima Aura.",
+    "Independiente de ello, es considerado un dios incomprendido, llamado erroneamente como el mentiroso pues su culto cree que jamas ha dicho una sola mentiras pero independiente de quien tiene razon o no, este dios es el responsable de la esperanza en la galaxia.",
+    "El libro de las profecias, la biblia de este dios narra sobre la idea del regreso de los dioses, es bien sabido que cuando La Amante ascendio, fue la primera de los dioses en declarar que regresarian en el fin de los tiempos, luego en la era de la monstruosidad fue la mismisima Mayor quien tomo la frase para tranquilizar a la humanidad pero según este libro, Priest ya habia dejado su mensaje grabado en piedra bastante tiempo antes pues sus palabras siempre estuvieron profundamente vinculadas a la esperanza, a la espera de tiempos mejores, a la supervivencia y a la fuerza de voluntad.",
+    "Pese a eso, los que no creen en este dios consideran que el libro de las profecias no es mas que la ultima gran mentira, manipulacion y gesto de control por parte de Priest hacia la humanidad pues ¿que razones tendria Priest para dar esperanza?",
+    "Barda 3-8: “Y el niño tomo y bebio, bañado en sangre e ignorancia antes de negar a sus padres y elegir un nombre como si todo el dia no hubiese sido nada en tan corta vida”",
+    "Oby 5-16: “Y entonces bajo, con la sonrisa de quien acababa de conocer a la mujer mas hermosa de la tierra y lleno de confianza declaro -Aceptare unirme y desde dentro los destruire-”",
+    "Oby 10-5: “Mintio por amor, mintio por piedad, mintio por un mundo mejor, cuando se alejo de aquellos que amaba, el arrepentimiento lo invadio, pero su fe y amor eran mas”",
+    "Es dificil determinar quien fue Priest en realidad, es un dios bastante polemico como los otros dioses que provenian del llamado dragon a los que claro, Priest pertenecia y pese a ello, muchos de los creyentes de priest son de los que mas insisten en la fe de que los dioses regresaran tarde o temprano y que eso no sera mas que una señal da una nueva era dorada para la humanidad.",
+    "Su plano son los bosques blancos, una frondosa foresta de arboles que brillan como la enana del nucleo del Stella y que posee en su interior a varias de las mas peligrosas bestias del plano divino:",
+    "Pristherians – los susurradores de esperanza, renos y venados de 6 patas y dos bocas que emiten susurros a todo lo que se encuentre pisando la misma tierra que ellos, susurros de familiares fallecidos, amigos o amantes que mientras mas escuchas, mas pierdes tu alma hasta finalmente quedar solo en cuerpo en el plano mortal, un cascaron vacio.",
+    "O incluso los Ularitys – esclavizadores de la verdad, seres cadavericos que buscan poner a prueba a la humanidad entera, una sola mentira frente a el y te convertiras en uno mas de sus apendices...",
+    "pese a esto, dentro del plano se sabe que estas bestias no son nada agresivas y que en realidad son muy pacificas, bestias con las que charlar por la eternidad con una unica pega, no saber nunca si dicen o no la verdad."
+   ]
   },
   {
-   "name": "El Hermoso (Saik)",
+   "name": "El Hermoso (Zaika)",
    "subtitle": "Arte, alma y sensibilidad",
    "desc": "El más popular de los cinco dioses del Dragón; sus mitos lo retratan como una figura mesiánica que se enfrentó a La Mayor sobre cómo reconstruir el mundo, cediéndole (o siéndole arrebatado) su poder.",
-   "plano": "El Teatro Infinito, un escenario perpetuo accesible para todo aquel que ame profundamente el arte.",
    "id": "hermoso",
-   "tags": []
+   "tags": [
+    "Arte",
+    "Gracia (Elegancia)",
+    "Belleza"
+   ],
+   "reino": "El Teatro perpetuo, un teatro de infinitos escenarios y bancas donde los mejores artistas realizan obras imposibles en vida o el plano material y donde los amantes mas pasionales del arte tambien residen para contemplar las obras.",
+   "historia": [
+    "Dios del arte, del alma y la sensibilidad, otro dios polemico pues viniendo del dragon, se sabe lucho contra La Mayor y esta historia es... polemica para todos en el imperio.",
+    "Hay quienes creen que el hermoso, zaika, solo queria reconstruir el mundo a su imagen y semejanza, belleza pura por fuera y por dentro, pero La Mayor consideraba que lo mejor era corregir, que aun habian cosas que rescatar y esto llevo al cataclismo de su epoca, un enfrentamiento entre dioses que concluyo con lo que muchos creen fue la profanacion de lo divino, La Mayor robandole su poder a Zaika o al menos, esa es la version de este culto pues a ojos del imperio, fue Zaika quien aceptando la mision de La Mayor le cedio su poder.",
+    "Independiente de quien tenga la razon, este dios no llego a verse tan mal como el resto de los 5 del dragon, principalmente porque su belleza y sus mitos lo llevaron a asumir rapidamente una posicion que ningun otro dios podia ocupar: El Arte.",
+    "Zaika se posiciono bastante rapido, de los 5 dioses como el, Zaika siempre fue el mas popular y es que sus mitos son la viva imagen de un mesias.",
+    "El libro de la belleza habla de un niño que convertia el aire en pan, que daba refugio a los desamparados y curaba a los enfermos, un mesias que pronto decidio ser el salvador de toda la humanidad y que dependiendo de a quien le preguntes... le heredo su voluntad a La Mayor o quizas le fue robada, nunca habra concenso de eso.",
+    "Su plano es el teatro inifino, un escenario perfecto para todas las mas grandes obras de despues de la muerte, aquí caben todas las artes al mismo tiempo y no necesariamente debes ser un artista para entrar al reino, solo con amar el arte puedes entrar y ocupar una de las infinitas bancas para admirar el arte eterno.",
+    "¿Dato curioso? Aunque los Laeran no lo quieran reconocer jamas, ellos aspiran a que Zaika interceda por ellos en los juicios de Illu, esperan que el dios del arte los reconozca y los lleve a su reino... ¿te acuerdas de Isadora? Hablamos de ella en el video pasado, bueno, no se sabe bien donde termino tras su automoricion pero siendo yo una diosa proveniente de este universo les puedo decir que si, Isadora, pese a ser Laeran, fue reclamada por Zaika en su juicio."
+   ]
   },
   {
    "name": "El Navegante (Gael)",
    "subtitle": "Sueños y conciencia compartida",
    "desc": "El menos polémico de los dioses del Dragón; vinculado a los navegantes (subtipo de controladores) y a la Convergencia, advirtiendo contra su uso en no controladores.",
-   "plano": "Una caja infinita de arena negra hecha de irrealidad donde se puede moldear cualquier sueño, considerada la convergencia suprema de las conciencias de vivos y muertos.",
    "id": "navegante",
-   "tags": []
+   "tags": [
+    "Sueño",
+    "Deseo",
+    "Futuro (Aspiracional)"
+   ],
+   "reino": "Mar de arenas negras, un desierto donde las arenas estan esperando ser moldeadas por los soñadores y muertos para crear lo que la imaginacion permita.",
+   "historia": [
+    "Dios de los sueños, su reino es una caja de arena negra, una cuyos bordes se alejan eternamente y cuya arena esta hecha de irrealidad, lo que pareceria un reino comun y corriente, incluso simple al ser un oceano de arena perpetuo en el fondo es lo mas hermoso que existe, si llegas a aquí, podras tomar la arena del reino y construir todo aquello que mas sueñes.",
+    "Castillos, ciudades, imperios infinitos, dioses de dioses, monstruos indescriptibles, aquello que sueñes, por extremo o absurdo que suene es posible aquí, las arenas de este reino te permiten construir aquello que tu mente mas desee, imagine o incluso se le ocurra y esto es asi por su dios: Gael.",
+    "Otro de los dioses provenientes del dragon pero quizas el menos problemático, es de los provenientes del dragon mas aceptados dentro del imperio y es que se cree, según los mitos, La Mayor se valio del reino de los sueños para ganar frente a Zaika, la guerra de los tres cielos y practicamente en el gran esquema de las cosas.",
+    "¿Como? Es algo complicado, pero la realidad es que se cree que para proteger a la humanidad de los peligros de la convergencia -mas informacion en el video sobre los tipos y sub tipos-, la realidad es que no se sabe nada de esto.",
+    "Algunos creen que la convergencia es un espacio onirico entre el reino de Gael y el plano mortal, otros creen que es el propio reino y hay quienes mas bien creen que cualquier tipo de convergencia no es mas que una burda imitacion del reino.",
+    "¿que era la convergencia? Breve resumen, es la combinacion de incontables memorias en una sola mente, pueden ser mas de 2 hasta el infinito y es una herramienta de, justamente, los navegantes, el subtipo de invocador que pertenece a los controladores y que se cree, Gael hacia parte de ellos.",
+    "Es gracias a Gael que se sabe que la convergencia JAMAS deberia tocar a los no controladores y en parte es su advertencia la que ha impedido conocer en la actualidad los detalles sobre lo que podria pasar si un no controlador asume una convergencia mas alla de lo que ya mencionamos en su video, pero ademas, se cree que aunque se lograra una convergencia en los tiempos modernos, Gael la desmontaria al acto y aunque no hay pruebas, todos los mitos que giran entorno a Gael parecen confirmar que aquello que se considera su reino no es mas que la convergencia suprema, un lugar donde residen las miles de millones de consciencias de todos los vivos y muertos, la consciencia compartida de toda nuestra especie y una que solo podemos tocar en la muerte... o en los sueños."
+   ]
   },
   {
    "name": "El Olvidado (Rem)",
    "subtitle": "Viaje y desplazamiento espacial",
    "desc": "Su nombre original se perdió (recordado como Rem en las plegarias); los invocadores transportadores se encomiendan a él antes de realizar viajes interestelares.",
-   "plano": "El Océano de Estrellas, aguas negras repletas de galaxias navegables. Sus bestias son las Dorcas, criaturas similares a orcas divididas en materia y antimateria que guían a los buenos navegantes o cazan a los indignos.",
    "id": "olvidado",
-   "tags": []
+   "tags": [
+    "Viaje",
+    "Exploracion",
+    "Aventura"
+   ],
+   "reino": "Oceano de aguas celestiales, un oceano sin bordes ni costas donde los muertos exploran con navios de todas las eras de la humanidad buscando tesoros en el tiempo.",
+   "historia": [
+    "El dios del viaje, un dios cuyo nombre se ha perdido con el tiempo pero parece haber nacido de un grupo muy especial de seres humanos.",
+    "En el inicio del viaje estelar, muchos invocadores de distintas familias se reunieron para resolver un problema complicado, los tiempos.",
+    "Antes de siquiera salir del sistema, viajar a Pluton por ejemplo implicaba un viaje de 8 meses a 2 años dependiendo de la ubicación de Jupiter en el trayecto y para nuestra mala suerte, ese parecia nuestro limite tecnologico.",
+    "Asi entonces muchos invocadores recordaron al 4to proveniente del dragon, uno cuyo poder habia sido tomado tambien por La Mayor y aunque su nombre habia sido olvidado, se convirtio en una figura religiosa tambien como todos los demas del dragon y bueno, los mismos del panteon.",
+    "El Olvidado parecia ser una figura suprema para una profesion muy especifica y es que los transportadores, los invocadores enfocados en el movimiento en el espacio aunque talentosos, solo podian ver con miedo la idea de realizar los viajes espaciales, viajes que se veian menos complicados si se encomendaban en el unico transportador que creian, seria capaz de moverse por todo el universo sin un solo problema.",
+    "Algunos creen que este dios alguna vez se llamo Rem y esto es asi porque de los ritos que han llegado a la actualidad podemos destacar la oracion con la que los transportadores se encomiendan antes de cada viaje:",
+    "Rem, rem... que el espacio se sacuda a nuestro paso... rem rem... que nuestra llegada sea en los tiempos de tu divino designio...",
+    "Su reino se cree es el oceano de estrellas, una especie de agua negra llena de estrellas, galaxia y cumulos que los transportadores ansian transitar en barcazas de todas las eras de la humanidad en un eterno viaje hacia los confines del tiempo, de aquí sale una bestia mas del bestiario del ministerio del amor, las Dorcas.",
+    "Ballenas no titanicas, pero con la fuerza de atravesar cualquier cosa, cazadoras que reconocen a los mejores navegantes y los guian a tesoros en el tiempo o por el contrario cazan a los transportadores indignos, fisicamente se ven como una orca dividida en 2 elementos, la materia y antimateria, lo son todo y a la vez, su solo paso podria implicar el fin de todo lo que se crucen."
+   ]
   },
   {
-   "name": "El Temerario",
+   "name": "El Temerario (Gido)",
    "subtitle": "Destino y quienes lo desafían  y último en ser reconocido oficialmente",
    "desc": "Nació para equilibrar la comprensión humana de la entropía, pero envía fragmentos del gran esquema a sus creyentes que suelen destruir su consuelo espiritual al final de sus vidas.",
-   "plano": "El Árbol del Tiempo, contemplado desde el Jardín de la Entropía para descifrar los enigmas entre causalidad y casualidad.",
    "id": "temerario",
-   "tags": []
+   "tags": [
+    "Destino",
+    "Grandeza",
+    "Irresoluble"
+   ],
+   "reino": "Arbol del gran esquema de las cosas, aquí los creyentes se enfrentan a su mayor miedo, la nula existencia de un destino y el futuro indeterminado, aquí solo se admira el arbol y se reflexiona sobre el mismo por la eternidad.",
+   "historia": [
+    "Dios del destino pero tambien de aquellos que lo desafien.",
+    "Es extraño, en el Animus es bien sabido que no existe el destino, que solo existe un infinito numero de posibilidades a futuro pero aunque esa es una realidad, muchos humanos creen en el destino no porque nieguen las enseñanzas del imperio sino porque les consuela saber que hay un camino marcado y las cosas pasan por algo.",
+    "Es el ultimo de los provenientes del dragon y fue el ultimo dios en ser reconocido oficialmente por el imperio, nacio de recuerdos vacuos sobre la posible idea de un dios pero se le reconocio por ser un concepto necesario, no cualquiera puede entender en su magnitud la idea de la entropia y el gran esquema de las cosas y por ello, El temerario nacio para hacer de equilibrio.",
+    "El reino de este dios se cree que es... el arbol... ¿se acuerdan del baoqi y el arbol? Pues se cree que el plano del temerario es el arbol del tiempo, uno que no se navega, sino se admira desde el jardin de la entropia, tratando de entender los enigmas de la causalidad y la casualidad. Aquellos que se encomiendan al temerario suelen arrepentirse al final de sus dias pues este dios parece siempre enviar mensajes a sus creyentes, pequeños fragmentos del gran esquema de las cosas que terminan enfrentando las creencias de los seguidores pues, si han sido devotos por consuelo, la realidad de lo que hay al otro lado podria destruir hasta la ultima gota de sus almas."
+   ]
   },
   {
-   "name": "El Mortal",
+   "name": "El Mortal (Rensha)",
    "subtitle": "Perseverancia, esfuerzo y superación personal",
    "desc": "Primer \"nulo\" (ser sin alma) y benefactor de la familia Rhan. Contradictoriamente, los nulos tienen vedada la entrada al más allá por carecer de alma.",
-   "plano": "El Castillo Infinito, un laberinto imposible asociado al planeta-palacio fantasma Elumán, que solo abre sus puertas a la ausencia de alma. Sus bestias son los dapan, criaturas con manchas como anteojos que rastrean a los nulos.",
    "id": "mortal",
-   "tags": []
+   "tags": [
+    "Perseverancia",
+    "Esfuerzo",
+    "Autoestima"
+   ],
+   "reino": "~Desconocido~ Solo se sabe que aquellos sin alma, los nulos, son los unicos que pueden ingresar a este reino.",
+   "historia": [
+    "Dios de la perseverancia, el esfuerzo, la mejoria personal... es el dios mas improbable, el enigma divino pues se cree, fue el primer nulo y el que bendijo a los Raeshan con este mismo talento, contradictoriamente negando la entrada de los nulos al mas alla pues, bueno, carecen de alma que pueda trascender.",
+    "Dios en el fondo de cualquiera que quiera mejorar sin importar que, dios de aquellos que piensan que el talento no significa nada sin esfuerzo.",
+    "Su reino es el castillo infinito, un lugar en donde las puertas no llevan a ningun lugar, donde las ventanas no dan al exterior y donde los pasillos conectan siempre consigo mismos ¿por que?",
+    "Porque se cree que este plano... existe... que es real y esta escondido en algun lugar de la galaxia, esto porque parece ser que este plano solo abre sus puertas a la ausencia del alma.",
+    "Raro ¿verdad? Pero es incluso peor y es que se creia que este lugar era un mito... hasta que aparecio el Oghuman. Un planeta palacio fantasma, fisico y a la vez, intangible, lo que muchos creen es una fortaleza que conecta el plano material con el plano divino pero la realidad es que no se sabe, algunos dicen que este planeta palacio siempre existio pero solo se le aparece a los nulos errantes, a aquellos sin alma que vagan sin rumbo por la galaxia y tras la conspiracion... ups, spoilers... se le ha visto a las afueras de la galaxia aunque de nuevo, no se sabe nada sobre este lugar o si tan siquiera fuese real.",
+    "De aquí se creen que vienen los Dapan, osos manchados con aparentes anteojos que vagan aleatoriamente en algunos planetas, no tienen proposito biologico, aparecen un dia y vagan por el planeta como una bestia mas de la fauna local, no se sabe de que se alimentan o que hacen, pero muchos creen que tienen la mision de rastrear a los nulos, guiarlos de regreso al abrazo del mortal."
+   ]
   },
   {
-   "name": "La Regente",
+   "name": "La Regente (Laina)",
    "subtitle": "Gobierno, liderazgo y administración",
    "desc": "Fundó el imperio previo al Ánimus y juzga a todo aquel con cargos administrativos sin importar si cree en ella o no.",
-   "plano": "El Palacio Sumergido, núcleo burocrático del más allá donde mantiene un trono vacío reservado únicamente para quien demuestre la meta suprema de la gobernanza (posiblemente La Eterna).",
    "id": "regente",
-   "tags": []
+   "tags": [
+    "Gobierno",
+    "Autoridad",
+    "Orden"
+   ],
+   "reino": "El trono vacio, un palacio infinito sumergido en aguas sin superficie donde los muertos realizan pruebas infinitas para, algun dia, ocupar el trono de tronos, aquel que reina sobre todos los demas reinos de los dioses.",
+   "historia": [
+    "Diosa del gobierno y el liderazgo, la diosa que se cree tiene un ojo puesto sobre todo el Animus, su gobierno y cada decision que se toma, tambien, aquella que se cree fundo el imperio que precedio al Animus.",
+    "A esta diosa no te encomiendas, puede que quieras ser un gobernante ejemplar pero jamas te respondera, La Regente te juzgara independiente de si crees en ella o no, claro, solo si tienes algun puesto de administracion de cierta importancia.",
+    "Su plano es el Palacio sumergido, un castillo de dimensiones inconmensurables que se oculta en un profundo oceano sin superficie. Aqui se gobiernan a los muertos y la cosa de este plano es que muchos consideran, es el Animus del mas alla, se cree que todos los planos conviven mas alla de lo real, en espacios infinitos pero sin muros entre si y por eso mismo, cada reino parece tener un proposito para la eternidad.",
+    "Si esta teoria fuese cierta, este teino seria un Stella Palatium divino, el nucleo de todos los demas reinos, el lugar donde se gobierna lo ingobernable y ahi es donde radica el juicio de La Regente.",
+    "Se cree que este reino esta gobernado por la misma diosa en un trono vacio pues aunque ella sea la cabeza suprema de este reino, el trono vacio es un mensaje, solo los mejores gobernadores de la galaxia pueden ingresar a este reino, sin juicio, sin pasar por Illu y seran recibidos a una prueba infinita, estudiar a los vivos y su gobierno para cada mil años reportar lo que consideran es la meta suprema de la gobernanza pues solo si se da la respuesta correcta podrias llegar a ocupar el trono vacio de este reino.",
+    "Pese a que este palacio parece ser un constante juego de tronos, la realidad es que es mas un palacio de la perpetua burocracia y pese a ello... se cree que La Regente en el fondo mantiene a proposito el trono vacio pues... quizas solo hay una persona capaz de sentarse aquí, La Eterna a quien muchos creen, la regente espera ansiosa en la muerte pues quizas, solo aquella que nacio para gobernan, morira para seguir gobernando, sin descanso jamas."
+   ]
   },
   {
    "name": "El Convergente (Kimo)",
    "subtitle": "Estrategia y reflexión",
    "desc": "Consejero de La Regente y de La Eterna, padre de los Novikov y estratega clave junto a La Devastadora durante la Guerra de los Tres Cielos. Los guerreros se encomiendan a él para vencer de forma óptima.",
-   "plano": "El Arado de las Arenas Blancas, un templo con jardines zen y salones de bauki. Sus bestias son los polenomantes, espectros estrategas capaces de invocar bestias de otros planos que solo pueden ser vencidos mediante estrategia, bauki o reflexión profunda.",
    "id": "convergente",
-   "tags": []
+   "tags": [
+    "Duda",
+    "Reflexion",
+    "Estratagema"
+   ],
+   "reino": "Templo perpetuo, jardines de Karesansui que conectan con salones llenos de baoqui que conectan con mas jardines, todo hecho para la reflexion y el entrenamiento mental.",
+   "historia": [
+    "Dios de la estrategia y la reflexion, este dios es conocido por haber sido el consejero de La Regente, ser el padre de los Novikov y mas importante, ser aquel que aconsejo en el inicio del Animus a la mismisima Eterna.",
+    "El convergente o tambien conocido como Kimo es el dios de la estrategia pues se cree el estuvo al frente de cada estrategia durante la guerra de los tres cielos junto a La Devastadora y es que fue un dios muy clave para lo que es actualmente nuestro imperio y es, en el fondo, uno de los dioses mas populares de culto propio como la mismisima Mayor.",
+    "Por lo general todos los dioses pertenecen al mismo panteon y eso suele significar que hay un culto general a todos los dioses pero este mismo permite el culto propio, es decir, que tu creas en un unico dios entre los 20 y en ese sentido, los dioses mas populares son La Mayor, La Pura, El Gentil, La Sanadora y justo despues... El Convergente.",
+    "¿Por que? Bueno, porque el Animus es un imperio de cultura belica aunque solo se pelee consigo mismo y hayan dudas de que esas peleas sean reales... el punto es que es parte de nuestra cultura y Kimo es un dios al que muchos se encomiendan antes de una batalla, no como Shar que se encomiendan para luchar con honor, a Kimo te encomiendas para ganar de la manera mas optima posible.",
+    "Su reino es el arado de arenas blancas ¿has visto esos arados de arenas japoneses? Bueno, el reino de Kimo es un templo de salones llenos de Baoqui y sitios de arados donde el unico objetivo es entrenar la mente y reflexionar sobre la vida y la muerte, las bestias de este plano son las propias personas, espectros estrategas y extremadamente peligrosos a los que se les suele llamar “Polenomantes” y son eso, muertos de aura pura capaces de invocar a bestias de los planos divinos usando el lenguaje de los dioses unicamente por la gloria personal, la guerra eterna y la victoria absoluta... pero la razon por la que no hemos tenido, hasta ahora, una crisis de Polenomantes es porque no dejan de ser de los seres mas analiticos, filosoficos y reflexivos de la existencia, algo que les juega en contra pues los pocos que han salido de su plano han sido regresados a su plano por La Eterna.",
+    "¿te acuerdas cuando dije que el arado de arenas blancas es un templo lleno de, bueno, campos de arado y salones de Baoqi? Bueno, la razon es simple, solo puedes regresar a un Polenomante venciendolo con la reflexion o la estrategia, en una guerra abierta, si lograses ganar, el Polenomante simplemente desapareceria antes de ver tu rostro, con la derrota asegurada regresara sin mas y si no quieres una guerra a gran escala... un reto con Baoqi suele ser suficiente (eso o charlas con el Polenomante hasta que logres llevarlo a un estado de reflexion perpetua cosa que lo regresara al reino de Kimo hasta que su reflexion concluya) y los pocos Polenomantes traidos a la galaxia han sido derrotados rapidamente por La Eterna en Baoqi, es la mejor de la galaxia y se cree que no compite para no absorver todo el protagonismo de la disciplina y la cosa es que ni falta que le hace, pocos logran enfrentarse a un Polenomante y ganar, pues La Eterna tiene un 100% de tasa de victoria siempre y esa es la unica razon por la que nadie se aterra de que estos seres habiten la galaxia... a... cierto, desaparecio... Bueno se vienen tiempos divertidisimos. -se corta-"
+   ]
   },
   {
    "name": "La Pura (Dill)",
    "subtitle": "Pureza, niños y familia",
    "desc": "Única diosa que participó activamente en el consejo inicial del Ánimus junto a La Eterna, representando su opuesto cálido, pasional y transparente frente al carácter frío y calculador de la emperatriz.",
-   "plano": "La Costa del Millón de Colores, un paraíso idílico de arenas y corales donde sus creyentes pueden reunirse con sus familias sin necesidad de juicio.",
    "id": "pura",
-   "tags": []
+   "tags": [
+    "Pureza",
+    "Inocencia (de Infancia o Infaltil)",
+    "Familia"
+   ],
+   "reino": "Costas de colores, un lugar donde solo se viene a disfrutar la muerte según ideales platonicos de como debe ser la humanidad, una imposibilidad perfecta.",
+   "historia": [
+    "Diosa de la pureza, los niños, la familia, Dill... la unica diosa en tomar parte activa dentro del consejo del Animus cuando nacio, la unica que se considera, gobernaba el Animus junto a La Eterna al inicio cuando ella podia gobernarlo todo.",
+    "Esta diosa es considerada como la contraparte de La Eterna, donde nuestra regente es fria, calculadora, maquiavelica, controladora y profundamente solitaria... Dill era calida, pasional, impulsiva, transparente, libre y llena de amigos y familia.",
+    "Muchos creen que la pura debio ser la regente de la humanidad pero muchos no significa mayoria y ahi esta la perpetua discision entre el culto propio de Dill contra el Animus, en el fondo todo el imperio sabe que Dill no hubiese sido capaz de liderar a la humanidad contra la monstruosidad por mucho que fuese una diosa, no hubiese sabido que hacer durante la era de la paz aunque el consejo fuese perfecto y por lo mismo, se cree que este culto esta basado en una era que no existe y no existira nunca, en una humanidad imposible y corazones que quizas, nunca lograremos tener.",
+    "Su reino es la costa del millon de colores, una costa de arenas perfectas y corales tan inmensos y hermosos que ya quisieran los planetas mas hermosos de la galaxia, en este lugar se viene solo a vivir la idilica vida que profesa la pura, en el fondo si creias en la pura, es casi seguro que no necesitaras un juicio pero siempre puedes aceptarlo si consideras que tu familia merece entrar tambien y en dado caso, el juicio se dara solo para saber si ellos quieren unirse a ti en este lugar."
+   ]
   },
   {
    "name": "La Devastadora (Dana)",
    "subtitle": "Caos, diversión y ciencia",
    "desc": "Patrona de la familia Diálo; incomprendida por el imperio como mera fuerza caótica, es en realidad quien impulsa todo avance científico, matemático y armamentístico, siendo la única diosa que nunca abandonó el plano material y ayuda de manera sutil.",
-   "plano": "Un reino poco conocido fuera de los Diálo, cuyas bestias reconocen fácilmente a los miembros de su familia.",
    "id": "devastadora",
-   "tags": []
+   "tags": [
+    "Caos",
+    "Ciencia",
+    "Diversion"
+   ],
+   "reino": "~Desconocido~ Solo se sabe que habitan dragones de todas las mitologias, pero no se sabe siquiera si son benevolas o malvadas.",
+   "historia": [
+    "Finalmente, aquella del caos... la diosa que conspiro contra todos y para todos, la diosa imposible de leer y la impulsora de una cultura obsesiva en toda la humanidad, Dana.",
+    "No hay pierde, te encomiendas a ella si eres parte de los Diallo, sino ¿porque te encomendarias al caos? Es de las pocas en el panteon que no pasa por las puertas de Illu, su reino reclama a los suyos sin muchos problemas e Illu solo se asegura de que las cosas se mantengan en orden y la cosa es que, aunque sea la diosa del caos, es conocida en los Diallo como la diosa de la diversion y la ciencia.",
+    "Pocos conocieron a la verdadera Dana, los que se mantuvieron alejados de ella la detestaron tanto y se esforzaron tan poco por entenderla que la catalogaron solo como aquella del caos, pero su familia la conocia bien y es por ello que para ellos, es aquella del espiritu que los caracteriza, divertirse sin limites en la galaxia y llevar a la humanidad al culmen cientifico.",
+    "Dana no es una diosa de culto propio, si crees en ella crees en los demas pero si es una diosa bastante pasional, o crees en ella y la amas, o la detestas y repudias.",
+    "No hay punto medio y quizas esa es la razon por la que no se conoce mucho de su reino o sus bestias, en el fondo si no eres un Diallo, no te interesa nada de esta diosa y si fueses un Diallo, su reino y sus bestias te reconocen de forma tan facil que es imposible determinar que tanto peligro hay de aquello que viene de este lugar.",
+    "Pese a todo, es innegable que incluso familias opuestas a los diallo siempre terminan bajo el abrazo de Dana y la razon es que... si quieres avanzar en la ciencia, es casi imposible no caer en rezos hacia esta mal parida.",
+    "Armas, experimentos, fisica, matematica... toda ciencia cae en el abrazo de Dana y esto, bien o mal, suele implicar que aunque no creas en ella, involuntariamente terminaras implorandole que la bomba explote, que el cañon dispare, que la nave despegue o que los calculos sean los correctos y por como es Dana... ayuda.",
+    "Es la diosa mas presente en la galaxia, nunca se fue, siempre ha estado aquí, derramando el café sobre hojas para casualmente señalar errores de calculos, llenando de polvo ciertos motores para forzar una limpieza y asi revelar algun defecto o a veces regalando ideas en sueños, pero por ser quien es... nadie jamas le dara las gracias y pese a esto, tampoco le importa, en el fondo, lo unico que quiere una diosa como Dana es alegria, la alegria del avance, la alegria de proyectos que terminan en buen puerto, la alegria de la diversion o la misma alegria del caos, la diosa menos comprendida del imperio y aun asi, la unica que en el fondo, todos sabian que podia regresar y... sip, regreso... pese a ello... a nadie le importa, puede regresar cualquier dios y sera un evento cosmico de maginutdes incalculables, cualquiera menos Dana pues en el fondo, muchos la consideran como la menos divina de los dioses, en el imperio no creen que realmente haya regresado, solo lo escuchan como un mito y aun si fuese verdad, es quizas la unica que la humanidad entera cree no importa para la profecia del fin de los tiempos, una diosa tan poco respetada que... su regreso no significa nada..."
+   ]
   }
  ]
 }
