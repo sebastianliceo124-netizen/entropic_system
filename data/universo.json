@@ -856,7 +856,7 @@
   },
   {
    "name": "El Mentiroso (Priest)",
-   "subtitle": "Esperanza, supervivencia y fuerza de voluntad (proveniente del Dragón)",
+   "subtitle": "Esperanza, supervivencia y fuerza de voluntad",
    "desc": "Acusado de haber manipulado al panteón para que ascendiera, aunque su culto sostiene que jamás mintió y que su Libro de las Profecías anuncia el regreso de los dioses y una nueva era dorada.",
    "plano": "Los Bosques Blancos, foresta habitada por los prihistorians (venados de seis patas y dos bocas cuyos susurros pueden vaciar almas en el plano mortal) y los ularitis (esclavizadores de la verdad).",
    "id": "mentiroso",
@@ -864,7 +864,7 @@
   },
   {
    "name": "El Hermoso (Saik)",
-   "subtitle": "Arte, alma y sensibilidad (proveniente del Dragón)",
+   "subtitle": "Arte, alma y sensibilidad",
    "desc": "El más popular de los cinco dioses del Dragón; sus mitos lo retratan como una figura mesiánica que se enfrentó a La Mayor sobre cómo reconstruir el mundo, cediéndole (o siéndole arrebatado) su poder.",
    "plano": "El Teatro Infinito, un escenario perpetuo accesible para todo aquel que ame profundamente el arte.",
    "id": "hermoso",
@@ -872,7 +872,7 @@
   },
   {
    "name": "El Navegante (Gael)",
-   "subtitle": "Sueños y conciencia compartida (proveniente del Dragón)",
+   "subtitle": "Sueños y conciencia compartida",
    "desc": "El menos polémico de los dioses del Dragón; vinculado a los navegantes (subtipo de controladores) y a la Convergencia, advirtiendo contra su uso en no controladores.",
    "plano": "Una caja infinita de arena negra hecha de irrealidad donde se puede moldear cualquier sueño, considerada la convergencia suprema de las conciencias de vivos y muertos.",
    "id": "navegante",
@@ -880,7 +880,7 @@
   },
   {
    "name": "El Olvidado (Rem)",
-   "subtitle": "Viaje y desplazamiento espacial (proveniente del Dragón)",
+   "subtitle": "Viaje y desplazamiento espacial",
    "desc": "Su nombre original se perdió (recordado como Rem en las plegarias); los invocadores transportadores se encomiendan a él antes de realizar viajes interestelares.",
    "plano": "El Océano de Estrellas, aguas negras repletas de galaxias navegables. Sus bestias son las Dorcas, criaturas similares a orcas divididas en materia y antimateria que guían a los buenos navegantes o cazan a los indignos.",
    "id": "olvidado",
@@ -888,7 +888,7 @@
   },
   {
    "name": "El Temerario",
-   "subtitle": "Destino y quienes lo desafían (último proveniente del Dragón y último en ser reconocido oficialmente)",
+   "subtitle": "Destino y quienes lo desafían  y último en ser reconocido oficialmente",
    "desc": "Nació para equilibrar la comprensión humana de la entropía, pero envía fragmentos del gran esquema a sus creyentes que suelen destruir su consuelo espiritual al final de sus vidas.",
    "plano": "El Árbol del Tiempo, contemplado desde el Jardín de la Entropía para descifrar los enigmas entre causalidad y casualidad.",
    "id": "temerario",
