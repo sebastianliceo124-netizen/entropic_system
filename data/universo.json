@@ -772,5 +772,167 @@
    "Kunle",
    "Ada"
   ]
+ ],
+ "dioses": [
+  {
+   "name": "La Mayor",
+   "subtitle": "Creación y destrucción",
+   "desc": "Ánima canina de ojos amatista que descubrió cómo ascender, puso fin a la Guerra de los Tres Cielos y lideró a los exterminadores en la Era de la Monstruosidad. Es la madre de todos los dioses y creadora del Ánimus, dejando a su hija, La Eterna, como emperatriz.",
+   "plano": "Una biblioteca infinita donde cada libro representa una línea temporal futura; sus bestias son los mímicos (libros con ojos que guardan información prohibida).",
+   "id": "mayor",
+   "tags": []
+  },
+  {
+   "name": "El Gentil (Shar)",
+   "subtitle": "Garra, valor y honor",
+   "desc": "Hermano ciego de La Mayor y antiguo gobernante de la macrociudad de Terra Coronia. Dio origen a la familia Sharran (herederos naturales de Terra y expertos en el aura de Sensor).",
+   "plano": "La Cronia Infinita, versión perfecta de Terra Coronia repleta de coliseos eternos. Sus bestias son fantasmas y seres humanoides pacíficos que buscan combates honorables a muerte para regresar a su plano.",
+   "id": "gentil",
+   "tags": []
+  },
+  {
+   "name": "La Amante",
+   "subtitle": "Amor, confianza y lealtad",
+   "desc": "Pareja de La Mayor y una de las tres madres de La Eterna. Fundó la familia Datil (caracterizada por altos índices de elfaris/ánimas y ojos púrpuras), la última en unirse al Ánimus cuando ella falleció de forma natural. Sus ritos matrimoniales se celebran frente al océano.",
+   "plano": "Las Nupcias Eternas, un jardín coronado por el árbol del Diluvio (cuya savia de oro rosa potencia el amor romántico existente). Sus bestias son plantas y flores orientadas al enamoramiento.",
+   "id": "amante",
+   "tags": []
+  },
+  {
+   "name": "La Resiliente",
+   "subtitle": "Estabilidad, silencio y calma",
+   "desc": "Sobrevivió a la Guerra de los Tres Cielos y ascendió tras meditar sobre la destrucción y la muerte de El Charlatán, inaugurando a la familia Tinas. Es considerada la deidad más ausente porque busca que sus fieles (principalmente monjes) hallen su propia paz interior.",
+   "plano": "Una sabana infinita habitada por animales pacíficos originarios de Terra.",
+   "id": "resiliente",
+   "tags": []
+  },
+  {
+   "name": "La Curadora (Dina)",
+   "subtitle": "Sanidad, cuidado al prójimo y misericordia",
+   "desc": "Pareja de Shar; cuidó a los Sharran tras su muerte y restauró la vida y las junglas en Terra después de la guerra. Médicos y seguidores abren portales mediante la fe para invocar sus aguas sanadoras.",
+   "plano": "Un océano de aguas curativas. Sus bestias principales son las ballenas cósmicas (grabadas con constelaciones), que viajan por el espacio curando heridos y guiando a los moribundos.",
+   "id": "curadora",
+   "tags": []
+  },
+  {
+   "name": "El Primero (Ilu)",
+   "subtitle": "Altruismo, iluminación y autoconfianza",
+   "desc": "Fue el primer humano en ascender siguiendo los pasos de La Eterna. Actúa como moderador y juez tras la muerte, custodiando las puertas del plano divino y decidiendo el destino de las almas; sus fieles integran la divina fiscalía.",
+   "plano": "El umbral frente al plano divino; es el reino más simple y carece de bestias.",
+   "id": "primero",
+   "tags": []
+  },
+  {
+   "name": "El Charlatán",
+   "subtitle": "Palabra, oratoria, estrategia política y transparencia",
+   "desc": "Murió antes de la guerra y su fallecimiento marcó profundamente a La Resiliente. En los juicios tras la muerte actúa como abogado defensor y ofrece una segunda oportunidad a quienes reconocen sus errores.",
+   "plano": "Un camino de tránsito entre las puertas de Ilu y los demás planos. Sus bestias (chatos, luminos, alboranes, nimbos y traves) son almas redimidas que pierden sus recuerdos para acompañar y dar paz a humanos atormentados.",
+   "id": "charlatán",
+   "tags": []
+  },
+  {
+   "name": "La Solitaria",
+   "subtitle": "Soledad, simpleza y retiro tranquilo",
+   "desc": "Deidad venerada por quienes han cumplido sus metas vitales y buscan un descanso sereno tras una vida plena (destino que, según se cree, anhela La Eterna al final de sus días).",
+   "plano": "La Gran Estepa, una llanura infinita donde las almas se cruzan cada mil años para compartir un recuerdo inolvidable. Sus bestias son los caminantes errantes, espectros pacíficos que vagan brevemente por la galaxia.",
+   "id": "solitaria",
+   "tags": []
+  },
+  {
+   "name": "El Sacrificado",
+   "subtitle": "Martirio, penitentes y quienes han perdido la fe o fueron usados como piezas prescindibles",
+   "desc": "Fue empleado como sacrificio por La Mayor durante la Guerra de los Tres Cielos para asegurar la victoria. Ampara a quienes sufren en vano o niegan a las demás deidades.",
+   "plano": "El Limbo, refugio de descanso para los mártires. Sus bestias son cuervos hechos totalmente de sombra que buscan por la galaxia a quienes pronto descansarán en su reino.",
+   "id": "sacrificado",
+   "tags": []
+  },
+  {
+   "name": "El Poderoso",
+   "subtitle": "Balance y equilibrio absoluto entre vicios y virtudes",
+   "desc": "Amante de La Regente y deidad predilecta de los inquisidores. Participa como testigo imparcial en los juicios de Ilu a favor de la fiscalía o de El Charlatán.",
+   "plano": "El Gran Festival, un plano de celebración perpetua (combates, música y placeres) donde las almas que alcanzan el equilibrio perfecto trascienden convirtiéndose en polvo de estrellas.",
+   "id": "poderoso",
+   "tags": []
+  },
+  {
+   "name": "El Mentiroso (Priest)",
+   "subtitle": "Esperanza, supervivencia y fuerza de voluntad (proveniente del Dragón)",
+   "desc": "Acusado de haber manipulado al panteón para que ascendiera, aunque su culto sostiene que jamás mintió y que su Libro de las Profecías anuncia el regreso de los dioses y una nueva era dorada.",
+   "plano": "Los Bosques Blancos, foresta habitada por los prihistorians (venados de seis patas y dos bocas cuyos susurros pueden vaciar almas en el plano mortal) y los ularitis (esclavizadores de la verdad).",
+   "id": "mentiroso",
+   "tags": []
+  },
+  {
+   "name": "El Hermoso (Saik)",
+   "subtitle": "Arte, alma y sensibilidad (proveniente del Dragón)",
+   "desc": "El más popular de los cinco dioses del Dragón; sus mitos lo retratan como una figura mesiánica que se enfrentó a La Mayor sobre cómo reconstruir el mundo, cediéndole (o siéndole arrebatado) su poder.",
+   "plano": "El Teatro Infinito, un escenario perpetuo accesible para todo aquel que ame profundamente el arte.",
+   "id": "hermoso",
+   "tags": []
+  },
+  {
+   "name": "El Navegante (Gael)",
+   "subtitle": "Sueños y conciencia compartida (proveniente del Dragón)",
+   "desc": "El menos polémico de los dioses del Dragón; vinculado a los navegantes (subtipo de controladores) y a la Convergencia, advirtiendo contra su uso en no controladores.",
+   "plano": "Una caja infinita de arena negra hecha de irrealidad donde se puede moldear cualquier sueño, considerada la convergencia suprema de las conciencias de vivos y muertos.",
+   "id": "navegante",
+   "tags": []
+  },
+  {
+   "name": "El Olvidado (Rem)",
+   "subtitle": "Viaje y desplazamiento espacial (proveniente del Dragón)",
+   "desc": "Su nombre original se perdió (recordado como Rem en las plegarias); los invocadores transportadores se encomiendan a él antes de realizar viajes interestelares.",
+   "plano": "El Océano de Estrellas, aguas negras repletas de galaxias navegables. Sus bestias son las Dorcas, criaturas similares a orcas divididas en materia y antimateria que guían a los buenos navegantes o cazan a los indignos.",
+   "id": "olvidado",
+   "tags": []
+  },
+  {
+   "name": "El Temerario",
+   "subtitle": "Destino y quienes lo desafían (último proveniente del Dragón y último en ser reconocido oficialmente)",
+   "desc": "Nació para equilibrar la comprensión humana de la entropía, pero envía fragmentos del gran esquema a sus creyentes que suelen destruir su consuelo espiritual al final de sus vidas.",
+   "plano": "El Árbol del Tiempo, contemplado desde el Jardín de la Entropía para descifrar los enigmas entre causalidad y casualidad.",
+   "id": "temerario",
+   "tags": []
+  },
+  {
+   "name": "El Mortal",
+   "subtitle": "Perseverancia, esfuerzo y superación personal",
+   "desc": "Primer \"nulo\" (ser sin alma) y benefactor de la familia Rhan. Contradictoriamente, los nulos tienen vedada la entrada al más allá por carecer de alma.",
+   "plano": "El Castillo Infinito, un laberinto imposible asociado al planeta-palacio fantasma Elumán, que solo abre sus puertas a la ausencia de alma. Sus bestias son los dapan, criaturas con manchas como anteojos que rastrean a los nulos.",
+   "id": "mortal",
+   "tags": []
+  },
+  {
+   "name": "La Regente",
+   "subtitle": "Gobierno, liderazgo y administración",
+   "desc": "Fundó el imperio previo al Ánimus y juzga a todo aquel con cargos administrativos sin importar si cree en ella o no.",
+   "plano": "El Palacio Sumergido, núcleo burocrático del más allá donde mantiene un trono vacío reservado únicamente para quien demuestre la meta suprema de la gobernanza (posiblemente La Eterna).",
+   "id": "regente",
+   "tags": []
+  },
+  {
+   "name": "El Convergente (Kimo)",
+   "subtitle": "Estrategia y reflexión",
+   "desc": "Consejero de La Regente y de La Eterna, padre de los Novikov y estratega clave junto a La Devastadora durante la Guerra de los Tres Cielos. Los guerreros se encomiendan a él para vencer de forma óptima.",
+   "plano": "El Arado de las Arenas Blancas, un templo con jardines zen y salones de bauki. Sus bestias son los polenomantes, espectros estrategas capaces de invocar bestias de otros planos que solo pueden ser vencidos mediante estrategia, bauki o reflexión profunda.",
+   "id": "convergente",
+   "tags": []
+  },
+  {
+   "name": "La Pura (Dill)",
+   "subtitle": "Pureza, niños y familia",
+   "desc": "Única diosa que participó activamente en el consejo inicial del Ánimus junto a La Eterna, representando su opuesto cálido, pasional y transparente frente al carácter frío y calculador de la emperatriz.",
+   "plano": "La Costa del Millón de Colores, un paraíso idílico de arenas y corales donde sus creyentes pueden reunirse con sus familias sin necesidad de juicio.",
+   "id": "pura",
+   "tags": []
+  },
+  {
+   "name": "La Devastadora (Dana)",
+   "subtitle": "Caos, diversión y ciencia",
+   "desc": "Patrona de la familia Diálo; incomprendida por el imperio como mera fuerza caótica, es en realidad quien impulsa todo avance científico, matemático y armamentístico, siendo la única diosa que nunca abandonó el plano material y ayuda de manera sutil.",
+   "plano": "Un reino poco conocido fuera de los Diálo, cuyas bestias reconocen fácilmente a los miembros de su familia.",
+   "id": "devastadora",
+   "tags": []
+  }
  ]
 }
